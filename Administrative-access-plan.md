@@ -61,8 +61,8 @@ in the order they are needed in case of disaster recovery:
 
 ### Secure offline host ###
 
-Every service administrator needs a **secure offline host** (coming) for
-the safekeeping of cryptographic secrets and processing of confidential data.
+Every service administrator needs a [secure offline host](Secure offline host)
+for the safekeeping of cryptographic secrets and processing of confidential data.
 Each secure offline host is for the personal use of one person only.
 
 ### Sensitive data management ###
@@ -118,7 +118,8 @@ or shared copies of the sensitive data volume.
 Any of the following credentials allows almost unlimited access
 to a service instance and/or most of its data.
 These must be kept offline in a safe location,
-usually on a secure offline host and/or in a physical safe.
+usually on a [secure offline host](Secure offline host)
+and/or in a physical safe.
 
 Passphrases of secret keys must be kept separately from the keys that they
 are protecting; for example, if a private key is on the secure offline host,

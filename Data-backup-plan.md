@@ -1,29 +1,45 @@
 # Backup strategy #
 
 1. Security and confidentiality of personal data is inviolable.
-1. Technical and organizational measures taken by the data controller to protect the personal data against accidental or unlawful destruction or accidental loss, alteration, unauthorized disclosure or access must be documented.
-1. Any person acting under the authority of the data controller, including a processor, must not process the data except on documented instructions from the controller.
-1. The design complexity of a service instance should be kept as simple and manageable as possible, without compromising information security and confidentiality, and especially considering automated disaster recovery.
+1. Technical and organizational measures taken by the data controller
+   to protect the personal data against accidental or unlawful destruction
+   or accidental loss, alteration, unauthorized disclosure or access
+   must be documented.
+1. Any person acting under the authority of the data controller,
+   including a processor, must not process the data except
+   on documented instructions from the controller.
+1. The design complexity of a service instance should be kept as simple and
+   manageable as possible, without compromising information security and
+   confidentiality, and especially considering automated disaster recovery.
 
 ### Data retention and archival ###
 
 1. Data retention periods and policies must be documented.
-1. Latest verified backup data must be retained for the lifetime of the service instance.
+1. Latest verified backup data must be retained
+   for the lifetime of the service instance.
 1. Personal data retention is subject to different local regulations.
-1. During the service instance lifetime, archived versions of backup data may be retained for up to 5 years.
-1. After the service instance termination, archived backup data may be retained for up to 5 years.
-1. The relevant security credentials must be retained separately from the data that they protect.
+1. During the service instance lifetime, archived versions of backup data
+   may be retained for up to 5 years.
+1. After the service instance termination, archived backup data
+   may be retained for up to 5 years.
+1. The relevant security credentials must be retained separately
+   from the data that they protect.
 
 ### Objectives ###
 
-1. A service instance must be operable and maintainable by a small team of amateur system administrators or by a single person having an adequate set of competencies.
+1. A service instance must be operable and maintainable
+   by a small team of amateur system administrators or
+   by a single person having an adequate set of competencies.
 1. The recovery time objective (RTO) is about one week.
 1. The recovery point objective (RPO) is about two or three days.
-1. The recovery consistency objective (RCO) within two or more interconnected service instances in the event of one suffering a disaster is 100% for all end user personal data.
+1. The recovery consistency objective (RCO) within two or more
+   interconnected service instances in the event of one suffering a disaster
+   is 100% for all end user personal data.
 
 ### Inverse requirements ###
 
-* Currently, no RCO has been set for service administration, platform, infrastructure, and development environments.
+* Currently, no RCO has been set for service administration, platform,
+  infrastructure, and development environments.
 * Continuous archiving and point-in-time recovery (PITR) are not required.
 * Strong anonymity and plausible deniability are not required.
 
@@ -31,7 +47,8 @@
 
 ### Configuration data ###
 
-The configuration management process maintains all host and application configuration data under an external revision control service.
+The configuration management process maintains all host and application
+configuration data under an external revision control service.
 
 #### Public configuration data ####
 
@@ -50,7 +67,8 @@ Administrative access&nbsp;control inventory | com.example_bastion_ansible | htt
 
 ### Application data archives ###
 
-Each logical database is archived periodically to a separate file. The file name contains the database name and a timestamp.
+Each logical database is archived periodically to a separate file.
+The file name contains the database name and a timestamp.
 
 # Data protection #
 
@@ -63,13 +81,17 @@ in relation to the credentials management life cycle.
 
 ### Asymmetric cryptosystem for backup archive passwords ###
 
-* An archive file is encrypted symmetrically using a strong password that is saved in a file.
+* An archive file is encrypted symmetrically using a strong password
+  that is saved in a file.
 * Asymmetric encryption is used for protecting the password file.
 
-This system requires an **offline secure host** for opening the password files of backup archives to be restored. The backup client public keys must be collected and transferred to the offline secure host that encrypts the password files again for each client.
+This system requires a [secure offline host](Secure offline host) for opening
+the password files of backup archives to be restored. The backup client public
+keys must be collected and transferred to the secure offline host that encrypts
+the password files again for each client.
 
 * The encrypted archive files can be kept online.
-* Only the password files need to go through the offline secure host on restore.
+* Only the password files need to go through the secure offline host on restore.
 
 Credential | Use
 ---|---
@@ -80,10 +102,14 @@ Backup client private&nbsp;key | are generated on the clients for online decrypt
 
 ### Application data archive encryption ###
 
-Encryption of application data archive files is performed on the backup client nodes that are hosting the application or its database.
+Encryption of application data archive files is performed on the
+backup client nodes that are hosting the application or its database.
 
-1. Generate a Base64-encoded strong random password for each archive file. Save the password in a separate file named after the archive, but with a different file name extension.
-1. Use the generated password for symmetric encryption of the archive file. Indicate the encryption algorithm in the file name extension.
+1. Generate a Base64-encoded strong random password for each archive file.
+   Save the password in a separate file named after the archive,
+   but with a different file name extension.
+1. Use the generated password for symmetric encryption of the archive file.
+   Indicate the encryption algorithm in the file name extension.
 1. Shred the cleartext original archive file.
 1. Encrypt the password file using the backup service public key.
 1. Shred the cleartext original password file.
@@ -96,53 +122,79 @@ Physically secure storage is not required. All backup data is encrypted.
 
 ### On-site online data storage ###
 
-On-site online data storage facilities reside with the primary site hosting provider.
+On-site online data storage facilities reside with the primary site
+hosting provider.
 
-* The on-site backup service is configured to pull archive files from the client nodes.
-* Alternatively, the **on-site backup service address** is configured for each node (or group) that has direct access to push the archive files to the service.
+* The on-site backup service is configured to pull archive files
+  from the client nodes.
+* Alternatively, the **on-site backup service address** is
+  configured for each node (or group) that
+  has direct access to push the archive files to the service.
 
 #### Backup proxy hosts ####
 
-Access to the on-site backup storage service may be limited to backup proxy hosts. Backup data from other hosts is first aggregated on the backup proxy hosts.
+Access to the on-site backup storage service may be limited to backup proxy hosts.
+Backup data from other hosts is first aggregated on the backup proxy hosts.
 
-* The backup proxies are configured to pull archive files from those client nodes that have no direct access to the on-site backup service.
-* Alternatively, a **backup proxy service address** is configured for each node (or group) that does not have direct access to the on-site backup service, to push the archive files to the proxy host.
-* The backup proxy hosts are backup client nodes with access to the on-site backup service.
+* The backup proxies are configured to pull archive files from
+  those client nodes that have no direct access to the on-site backup service.
+* Alternatively, a **backup proxy service address** is configured
+  for each node (or group) that does not have direct access
+  to the on-site backup service, to push the archive files to the proxy host.
+* The backup proxy hosts are backup client nodes with access
+  to the on-site backup service.
 
 ### Off-site online data storage ###
 
-Off-site online data storage facilities reside with geographically diverse providers other than the primary site hosting provider.
+Off-site online data storage facilities reside with
+geographically diverse providers other than the primary site hosting provider.
 
-* The off-site backup service is configured to pull archive files from the on-site backup service.
-* Alternatively, the **off-site backup service address** is configured for an off-site backup agent node to transfer copies of the on-site archive files to the off-site backup service.
+* The off-site backup service is configured to pull archive files
+  from the on-site backup service.
+* Alternatively, the **off-site backup service address** is configured
+  for an off-site backup agent node to transfer copies of the on-site
+  archive files to the off-site backup service.
 
 ### Off-site offline data storage ###
 
 Off-site offline data storage facilities reside with the service administrators.
 
-The service administrators keep offline copies of the archives and their password files. Offline backups require physical access and therefore offer complete protection from online threats, except at the point when the offline copy is prepared or restored.
+The service administrators keep offline copies of the archives and
+their password files. Offline backups require physical access and therefore
+offer complete protection from online threats, except at the point when the
+offline copy is prepared or restored.
 
-The off-site offline data may be kept on an offline secure host.
+The off-site offline data may be kept on a
+[secure offline host](Secure offline host).
 
 # Data transfer protocols #
 
 ### Secure in-band channel ###
 
-Encrypted archive files and their encrypted password files are transferred from the backup clients to the on-site backup service over the SCP or SFTP protocol either directly or via a backup proxy host.
+Encrypted archive files and their encrypted password files are transferred
+from the backup clients to the on-site backup service over the SCP or SFTP
+protocol either directly or via a backup proxy host.
 
-The asymmetrically encrypted password files are transferred to administrative client systems to be stored offline.
+The asymmetrically encrypted password files are transferred to administrative
+client systems to be stored offline.
 
-The on-site backup service and/or the backup clients are configured for SSH public key authentication to allow non-interactive access.
+The on-site backup service and/or the backup clients are configured for
+SSH public key authentication to allow non-interactive access.
 
 ### Secure out-of-band channel ###
 
-The service administrators can connect to the off-site backup service out-of-band with regard to the service instance. Other backup related channels are currently in-band.
+The service administrators can connect to the off-site backup service
+out-of-band with regard to the service instance.
+Other backup related channels are currently in-band.
 
-The hosting provider does not count internal traffic between the service nodes and the on-site backup service towards traffic quotas.
+The hosting provider does not count internal traffic between the
+service nodes and the on-site backup service towards traffic quotas.
 
 ### Physical delivery ###
 
-The offline backups kept by the service administrators require physical delivery of removable media or a storage device to an online node when preparing or restoring the backups.
+The offline backups kept by the service administrators require
+physical delivery of removable media or a storage device to an online node
+when preparing or restoring the backups.
 
 # Backup infrastructure locations #
 
