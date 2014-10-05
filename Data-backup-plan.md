@@ -54,7 +54,10 @@ Each logical database is archived periodically to a separate file. The file name
 
 # Data protection #
 
-Backup access credentials are covered by the administrative access plan. The administrative access plan must observe backup data retention in relation to the credentials management life cycle.
+Backup access credentials are covered by the
+[administrative access plan](Administrative access plan).
+The administrative access plan must observe backup data retention
+in relation to the credentials management life cycle.
 
 ![Diagram: Triple backup with crypto](img/Triple_backup_with_crypto.png)
 
