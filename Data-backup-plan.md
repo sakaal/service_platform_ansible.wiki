@@ -114,6 +114,61 @@ backup client nodes that are hosting the application or its database.
 1. Encrypt the password file using the backup service public key.
 1. Shred the cleartext original password file.
 
+### Application data restoration from archives ###
+
+Restoration of application data from encrypted archive files
+requires the following steps:
+
+1. Collect the encrypted password files of each backup archive to be restored.
+   These are also called the *safe password files*.
+
+1. Collect the backup client public keys from all the client nodes
+   where the data is to be restored.
+
+1. Transfer the safe password files and client keys to an ACS together with
+   a map specifying which archive will be restored on which client node.
+
+1. Copy the safe password files, client keys, and the map to removable media.
+
+1. Bring the removable media to the secure offline host
+   that has the backup service private key.
+
+1. Decipher the safe password files (on an encrypted file system).
+   This produces the plaintext password files.
+
+1. Encrypt the plaintext password files again to the public key of each client
+   node according to the map. This produces the *client password files*.
+
+1. Shred the plaintext password files on the offline host.
+
+1. Copy the client password files and their destination client addresses
+   to the removable media.
+
+1. Shred the client password files on the offline host.
+   (Leave them on the removable media only.)
+
+1. Bring the removable media back to an ACS.
+
+1. Transfer the client password files to their destination client nodes.
+
+1. Shred the client password files on the ACS and on the removable media.
+
+1. Transfer the symmetrically encrypted application data archives
+   from the nearest backup storage location to each of the relevant
+   destination client nodes to be restored.
+
+1. Decipher the client password files using the backup client private key
+   (on an encrypted file system) on the destination node.
+
+1. Decipher the application data archives using the password files.
+
+1. Shred the plaintext and client password files on the client node.
+
+1. Restore the application data on the client nodes.
+
+1. After the application data has been restored,
+   delete the archive copies on the client node.
+
 # Data storage locations #
 
 Backup data storage providers are documented in the service catalog.
