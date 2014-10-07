@@ -169,6 +169,82 @@ requires the following steps:
 1. After the application data has been restored,
    delete the archive copies on the client node.
 
+### Re-encryption (in the event of potential private key compromise) ###
+
+Always use backup service keys with a remaining validity period that
+is significantly longer than the archive data retention period.
+This avoids the need to re-encrypt the archives under normal conditions.
+
+Existing archives may have to be re-encrypted under certain circumstances:
+
+* If the backup service private key was to expire
+  before the archival period of the data.
+* If the backup service private key may have been compromised.
+* If new means may be expected to emerge to compromise the currently
+  effective cryptosystem before the end of the archival period.
+
+The risk of unauthorized access to copies of the encrypted archives is
+likely to occur. An encryption method that is currently considered secure
+by cryptanalysis may become vulnerable due to future advances in technology.
+In order to protect the confidentiality of personal data and the privacy of
+people who may still be living, a recommended safety margin designed for
+long-term data retention should apply.
+
+#### Limitations ####
+
+Re-encrypting archives is not effective in case a service administrator
+no longer enjoys trust of the people whose personal data is archived.
+An undependable person, having enjoyed administrative privileges, may
+be in possession of a copy of the archives before the re-encryption,
+and withhold the fact.
+
+#### Procedure ####
+
+With the current implementation, the re-encryption procedure is as follows:
+
+##### Before processing #####
+
+1. All remaining backup clients must have been changed to use a different key.
+   Do not re-encrypt archives, if their key is still in use.
+1. Any archive files that have passed their retention period must be securely
+   erased.
+1. Redundant copies must exist of the entire archives to the current key (that
+   is going to be changed). In order not to lose redundancy, proceed one copy
+   at a time. Do not process all the copies at the same time.
+1. Verify the data integrity of at least two copies of the entire archives.
+1. Check that the secure offline host has at least twice the size of the entire
+   archive available in free local storage capacity. If the offline host does
+   not have sufficient capacity, the processing may have to be split in batches.
+
+##### Offline processing #####
+
+1. Load a copy of the application data archives (that will be retained)
+   to a secure offline host.
+1. Verify the data integrity of the loaded copy.
+1. Decipher the archives, one file at a time, generating a new random
+   password for each, and encrypt them to the new keys.
+1. Transfer the new archives back to an online ACS to be restored in the
+   archival storage facilities.
+
+##### Replacing of the old archives #####
+
+In order not to lose redundancy, do these steps one copy at a time:
+
+1. Another verified copy, old or new, of the entire archives must exist
+   before processing this copy.
+1. If the storage facility supports secure data erasure, issue that command
+   to wipe this copy of the entire old archives. Otherwise, use whichever
+   available method is the most appropriate.
+1. Load the new archives back to the storage facility, in place where
+   the old archives existed.
+
+##### After processing #####
+
+Every copy of the archives in existence (or no longer in existence) must
+have been processed. Retaining any archives to the key that is now obsolete
+would be an unacceptable security risk.
+
+
 # Data storage locations #
 
 Backup data storage providers are documented in the service catalog.
