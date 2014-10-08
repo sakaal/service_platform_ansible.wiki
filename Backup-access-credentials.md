@@ -1,12 +1,12 @@
 This document details the complete life cycle management (coming)
 of access credentials to the application data archives.
 
-Credential | Life&nbsp;span | Management | Used where | Purpose
+Credential | Life&nbsp;span | Management | Used where to what purpose
 ---|:-:|---|---|---
-The backup service public key | Long (archival&nbsp;period) | Distributed to the clients | online on the hosts that produce application data archives | Encrypt the password files used for protecting application data archives.
-The backup service private key | Long (archival&nbsp;period) | Generated manually and kept offline by service administrators | offline on a host where password files for the archives are decrypted before restoring application data | Decrypt the password files used for protecting application data archives.
-Backup client public keys | Short (client&nbsp;node) | Collected from the clients | offline on a host that has the password files for archives to be restored | Encrypt password files to be sent back to each client for restoring application data from archives.
-Backup client private keys | Short (client&nbsp;node) | Generated on each client | online on a host where application data is restored from the archives | Decrypt password files to use for restoring application data from archives.
+Backup service public key | Long (archival period) | Distributed to the clients | Used online on the hosts that produce application data archives; TO: Encrypt the password files used for protecting the archives.
+Backup service private key | Long (archival period) | Generated manually and kept offline by service administrators | Used offline on a host where password files for the archives are decrypted before restoring application data; TO: Decrypt the password files used for protecting the archives.
+Backup client public keys | Short (client&nbsp;node) | Collected from the clients | Used offline on a host that has password files for archives to be restored; TO: Encrypt the password files to be sent back to each client for restoring application data from the archives.
+Backup client private keys | Short (client&nbsp;node) | Generated on each client | Used online on a host where application data is restored from archives; TO: Decrypt password files to use for restoring application data from the archives.
 
 ### File naming convention ###
 
