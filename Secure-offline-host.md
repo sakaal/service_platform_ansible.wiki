@@ -114,6 +114,19 @@ See: Wikipedia on [shred limitations](http://en.wikipedia.org/wiki/Shred_%28Unix
    * Please keep in mind that the secret data on the offline host
      is more security-critical than the sensitive data on the ACS. 
 
+## Backing up a secure offline host ##
+
+Backup copies of secret data stored on the secure offline host may only be made
+on encrypted memory devices that have not and never will be connected to any
+device that may have been or might become connected to the Internet or any
+wireless network.
+
+Use of secure backup media is permitted on hosts permanently contained within
+private, physically isolated wired networks that the service administrator can
+personally guarantee to be secure.
+
+Keys to secure backup media are kept in the document safe.
+
 ## Disposal of digital media ##
 
 Try to dispose of old storage devices while they are still functional.
