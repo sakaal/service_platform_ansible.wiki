@@ -21,7 +21,7 @@ a few years, the risk of unauthorized access necessitates an assumption of a
 longer-than-intended period.
 
 The archives private key is a secret to only be disclosed to the service
-administrators (who are usually private citizens).
+administrators (who are usually private individuals).
 
 #### Order for disclosure ####
 
@@ -81,6 +81,10 @@ Copy the public key to the relevant
 [configuration item](https://github.com/sakaal/com.example.main_ansible/blob/master/group_vars/all)
 in the main configuration repository.
 
+The configuration item for
+[key parameter default values](https://github.com/sakaal/service_platform_ansible/blob/master/roles/archive_keys/defaults/main.yml)
+is managed under the service platform CMDB.
+
 ### File naming convention ###
 
 Note that most of the keys are deployed on different nodes.
@@ -107,3 +111,7 @@ Example:
     etc/pki/archives/2013/20131231T0000Z_archives-private.pem
     etc/pki/archives/2013/client/guest.host.example.com_20131231T0000Z_backup-client-public.pem
     etc/pki/archives/2013/client/guest.host.example.com_20131231T0000Z_backup-client-private.pem
+
+## References ##
+
+* https://www.enisa.europa.eu/activities/identity-and-trust/library/deliverables/algorithms-key-sizes-and-parameters-report
