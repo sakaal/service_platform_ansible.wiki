@@ -54,7 +54,7 @@ in the order they are needed in case of disaster recovery:
 
 1. ACS access credentials
 1. Secure offline host access credentials
-1. Backup access credentials (coming)
+1. [Backup access credentials](Backup access credentials)
 1. X.509 cryptographic certificates (coming) and related passphrases
 1. SSH PKI keys
 1. Various super user passwords (coming)
@@ -90,7 +90,7 @@ or shared copies of the sensitive data volume.
     accounts/                      # Various human readable access credentials and other data
             <account-id>/
     
-    backups/restore/               # Archive password files encrypted to backup client public key
+    archives/restore/              # Archive password files encrypted to backup client public key
             jenkins_guest.host.example.com_2014-10-04T0413Z.pass.client
     
     bastion/                       # SSH keys with read-only access to the bastion configuration repository

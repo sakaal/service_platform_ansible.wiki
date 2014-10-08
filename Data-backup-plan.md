@@ -36,6 +36,19 @@
    interconnected service instances in the event of one suffering a disaster
    is 100% for all end user personal data.
 
+### Service administrators ###
+
+With the given constraints, there is no reasonable way to prevent a service
+administrator, who has unlimited access to a service instance, from gaining
+full access to the same data that is contained in the archives.
+Therefore, this approach does not attempt to protect the archives from the
+service administrators. People who use a service must be able to trust its
+administrators.
+
+Anyone with access to any of the archive data storage facilities and the backup
+service private key can restore data from the application data archives.
+Only the service administrators are trusted with these credentials.
+
 ### Inverse requirements ###
 
 * Currently, no RCO has been set for service administration, platform,
@@ -72,7 +85,7 @@ The file name contains the database name and a timestamp.
 
 # Data protection #
 
-Backup access credentials are covered by the
+[Backup access credentials](Backup access credentials) are covered by the
 [administrative access plan](Administrative access plan).
 The administrative access plan must observe backup data retention
 in relation to the credentials management life cycle.
@@ -115,6 +128,20 @@ backup client nodes that are hosting the application or its database.
 1. Shred the cleartext original password file.
 
 ### Application data restoration from archives ###
+
+The following access credentials are needed:
+
+* **Administrative client system** (ACS)
+  * ACS file system encryption
+  * ACS user account
+  * ACS sensitive data management
+    * Administrative access to the online service
+* **Removable media** file system encryption
+* **Secure offline host** (SOH)
+  * SOH file system encryption
+  * SOH user account
+  * SOH secret data management
+    * Backup service private keys of the times when the archives were encrypted
 
 Restoration of application data from encrypted archive files
 requires the following steps:
@@ -327,7 +354,16 @@ The offline backups kept by the service administrators require
 physical delivery of removable media or a storage device to an online node
 when preparing or restoring the backups.
 
-# Backup infrastructure locations #
+# Disaster recovery #
+
+The service has been designed from ground up to be recoverable.
+Disaster recovery procedure is the same as the **service deployment process**
+(coming) with the latest verified data from the archives.
+
+1. Reinstantiate configuration data from the CMDBs.
+1. Restore application data from the archives.
+
+### Backup infrastructure locations ###
 
 Hosting providers are documented in the service catalog.
 
