@@ -45,8 +45,8 @@ Therefore, this approach does not attempt to protect the archives from the
 service administrators. People who use a service must be able to trust its
 administrators.
 
-Anyone with access to any of the archive data storage facilities and the backup
-service private key can restore data from the application data archives.
+Anyone with access to any of the archive data storage facilities and the
+archives private key can restore data from the application data archives.
 Only the service administrators are trusted with these credentials.
 
 ### Inverse requirements ###
@@ -85,31 +85,31 @@ The file name contains the database name and a timestamp.
 
 # Data protection #
 
-[Backup access credentials](Backup access credentials) are covered by the
+[Archive keys](Archive keys) are covered by the
 [administrative access plan](Administrative access plan).
-The administrative access plan must observe backup data retention
+The administrative access plan must observe the archival data retention periods
 in relation to the credentials management life cycle.
 
 ![Diagram: Triple backup with crypto](img/Triple_backup_with_crypto.png)
 
-### Asymmetric cryptosystem for backup archive passwords ###
+### Asymmetric cryptosystem for data archive passwords ###
 
 * An archive file is encrypted symmetrically using a strong password
   that is saved in a file.
 * Asymmetric encryption is used for protecting the password file.
 
 This system requires a [secure offline host](Secure offline host) for opening
-the password files of backup archives to be restored. The backup client public
-keys must be collected and transferred to the secure offline host that encrypts
-the password files again for each client.
+the password files of archives to be restored. The backup client public keys
+must be collected and transferred to the secure offline host that encrypts the
+password files again for each client.
 
 * The encrypted archive files can be kept online.
 * Only the password files need to go through the secure offline host on restore.
 
 Credential | Use
 ---|---
-Backup service public&nbsp;key  | is distributed to all clients for online encryption of archive password files on the client.
-Backup service private&nbsp;key | is kept offline for decryption of password files of archives to be restored.
+Archives public&nbsp;key  | is distributed to all clients for online encryption of archive password files on the client.
+Archives private&nbsp;key | is kept offline for decryption of password files of archives to be restored.
 Backup client public&nbsp;key  | are collected from the clients (upon restore) for offline encryption of archive password files to be transferred back to each client.
 Backup client private&nbsp;key | are generated on the clients for online decryption of password files for data to be restored from archives on the client.
 
@@ -124,7 +124,7 @@ backup client nodes that are hosting the application or its database.
 1. Use the generated password for symmetric encryption of the archive file.
    Indicate the encryption algorithm in the file name extension.
 1. Shred the cleartext original archive file.
-1. Encrypt the password file using the backup service public key.
+1. Encrypt the password file using the archives public key.
 1. Shred the cleartext original password file.
 
 ### Application data restoration from archives ###
@@ -141,12 +141,12 @@ The following access credentials are needed:
   * SOH file system encryption
   * SOH user account
   * SOH secret data management
-    * Backup service private keys of the times when the archives were encrypted
+    * Archives private keys of the times when the archives were encrypted
 
 Restoration of application data from encrypted archive files
 requires the following steps:
 
-1. Collect the encrypted password files of each backup archive to be restored.
+1. Collect the encrypted password files of each archive to be restored.
    These are also called the *safe password files*.
 
 1. Collect the backup client public keys from all the client nodes
@@ -158,7 +158,7 @@ requires the following steps:
 1. Copy the safe password files, client keys, and the map to removable media.
 
 1. Bring the removable media to the secure offline host
-   that has the backup service private key.
+   that has the archives private key.
 
 1. Decipher the safe password files (on an encrypted file system).
    This produces the plaintext password files.
@@ -181,7 +181,7 @@ requires the following steps:
 1. Shred the client password files on the ACS and on the removable media.
 
 1. Transfer the symmetrically encrypted application data archives
-   from the nearest backup storage location to each of the relevant
+   from the nearest archive storage location to each of the relevant
    destination client nodes to be restored.
 
 1. Decipher the client password files using the backup client private key
@@ -198,15 +198,15 @@ requires the following steps:
 
 ### Re-encryption (in the event of potential private key compromise) ###
 
-Always use backup service keys with a remaining validity period that
+Always use archival keys with a remaining validity period that
 is significantly longer than the archive data retention period.
 This avoids the need to re-encrypt the archives under normal conditions.
 
 Existing archives may have to be re-encrypted under certain circumstances:
 
-* If the backup service private key was to expire
+* If the archives private key was to expire
   before the archival period of the data.
-* If the backup service private key may have been compromised.
+* If the archives private key may have been compromised.
 * If new means may be expected to emerge to compromise the currently
   effective cryptosystem before the end of the archival period.
 
@@ -274,9 +274,9 @@ would be an unacceptable security risk.
 
 # Data storage locations #
 
-Backup data storage providers are documented in the service catalog.
+Archive data storage providers are documented in the service catalog.
 
-Physically secure storage is not required. All backup data is encrypted.
+Physically secure storage is not required. All archived data is encrypted.
 
 ### On-site online data storage ###
 
@@ -291,8 +291,8 @@ hosting provider.
 
 #### Backup proxy hosts ####
 
-Access to the on-site backup storage service may be limited to backup proxy hosts.
-Backup data from other hosts is first aggregated on the backup proxy hosts.
+Access to the on-site backup service may be limited to backup proxy hosts.
+Archives from other hosts are first aggregated on the backup proxy hosts.
 
 * The backup proxies are configured to pull archive files from
   those client nodes that have no direct access to the on-site backup service.
@@ -311,14 +311,14 @@ geographically diverse providers other than the primary site hosting provider.
   from the on-site backup service.
 * Alternatively, the **off-site backup service address** is configured
   for an off-site backup agent node to transfer copies of the on-site
-  archive files to the off-site backup service.
+  archives to the off-site backup service.
 
 ### Off-site offline data storage ###
 
 Off-site offline data storage facilities reside with the service administrators.
 
 The service administrators keep offline copies of the archives and
-their password files. Offline backups require physical access and therefore
+their password files. Offline archives require physical access and therefore
 offer complete protection from online threats, except at the point when the
 offline copy is prepared or restored.
 
@@ -341,18 +341,18 @@ SSH public key authentication to allow non-interactive access.
 
 ### Secure out-of-band channel ###
 
-The service administrators can connect to the off-site backup service
+The service administrators can connect to the off-site archives
 out-of-band with regard to the service instance.
 Other backup related channels are currently in-band.
 
 The hosting provider does not count internal traffic between the
-service nodes and the on-site backup service towards traffic quotas.
+service nodes and the on-site archives towards traffic quotas.
 
 ### Physical delivery ###
 
-The offline backups kept by the service administrators require
+The offline archives kept by the service administrators require
 physical delivery of removable media or a storage device to an online node
-when preparing or restoring the backups.
+when preparing or restoring the archives.
 
 # Disaster recovery #
 

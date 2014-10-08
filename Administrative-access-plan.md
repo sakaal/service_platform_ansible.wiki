@@ -54,7 +54,7 @@ in the order they are needed in case of disaster recovery:
 
 1. ACS access credentials
 1. Secure offline host access credentials
-1. [Backup access credentials](Backup access credentials)
+1. Application data [archive keys](Archive keys)
 1. X.509 cryptographic certificates (coming) and related passphrases
 1. SSH PKI keys
 1. Various super user passwords (coming)
@@ -129,7 +129,7 @@ then the passphrase may be kept on paper in a separate document safe.
   (unlimited access to a service instance)
 * The sensitive data file system encryption passphrase (unlimited access
   to a service instance)
-* The backup service private key (unlimited access to backup archives
+* The archives private key (unlimited access to the application data archives
   of a service instance)
 
 Certain highly sensitive data, for example end user passwords

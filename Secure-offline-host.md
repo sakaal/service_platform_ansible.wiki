@@ -17,7 +17,7 @@ in the following documents:
 
 * [Administrative access plan](Administrative access plan)
 * [Data backup plan](Data backup plan)
-* Backup access credentials (coming)
+* [Archive keys](Archive keys)
 * Document safe (coming)
 
 ## Preparing a secure offline host ##
