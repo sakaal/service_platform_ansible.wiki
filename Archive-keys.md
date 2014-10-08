@@ -41,12 +41,6 @@ of several people who may be unrelated to the case.
 A service administrator generates a new archives key pair on a
 [secure offline host](Secure offline host).
 
-Secret data stored on the secure offline host may only be backed up on encrypted
-memory devices that have not and never will be used with any device that may
-have been or might become connected to the Internet or any wireless network.
-Use is permitted within a private, physically isolated wired network that the
-service administrator can personally guarantee to be secure.
-
 Perform the following steps as the `root` user (or using `sudo`)
 on the secure offline host.
 
