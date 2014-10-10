@@ -91,7 +91,7 @@ or shared copies of the sensitive data volume.
             <account-id>/
     
     archives/restore/              # Archive password files encrypted to backup client public key
-            jenkins_guest.host.example.com_2014-10-04T0413Z.pass.client
+            jenkins_ci_guest.host.example.com_2014-10-04T0413Z.pass.client
     
     bastion/                       # SSH keys with read-only access to the bastion configuration repository
             com.example_bastion_deployment-2014-09-27_id_rsa
