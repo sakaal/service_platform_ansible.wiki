@@ -51,7 +51,10 @@ Make the archival keys directory:
 
 Generate the archives private key:
 
-    openssl genrsa -out archives-private.pem 15360
+    openssl genpkey -algorithm RSA\
+     -out archives-private.pem -outform PEM\
+     -pkeyopt rsa_keygen_bits:15360\
+     -pkeyopt rsa_keygen_pubexp:65537
 
 Generating a long RSA private key may take a relatively long time.
 Here are some examples to help planning:
