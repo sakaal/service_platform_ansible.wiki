@@ -59,10 +59,10 @@ Generate the archives private key:
 Generating a long RSA private key may take a relatively long time.
 Here are some examples to help planning:
 
-Modulus/bits | Device model          |   Time/min | Year
-------------:|-----------------------|-----------:|-----:
-       15360 | Lenovo ThinkPad T530  |      4 min | 2014
-       15360 | Raspberry Pi Model B+ |     86 min | 2014
+Modulus/bits | Device model          |   Time/min   | Year
+------------:|-----------------------|:------------:|-----:
+       15360 | Lenovo ThinkPad T530  | 84 s – 4 min | 2014
+       15360 | Raspberry Pi Model B+ |     86 min   | 2014
 
 Generate the archives public key:
 
@@ -73,6 +73,17 @@ The private key file is used as reference for both to get a matching timestamp.
 
     mv archives-public.pem `date -u +%Y%m%dT%H%MZ -r archives-private.pem`_archives-public.pem
     mv archives-private.pem `date -u +%Y%m%dT%H%MZ -r archives-private.pem`_archives-private.pem
+
+Create a subdirectory for the time-stamped keys according to the file naming
+convention:
+
+    mkdir `date -u +%Y`
+
+Move the time-stamped keys to the subdirectory and create the symbolic links
+according to the naming convention. 
+
+    sudo ln -s 2014/20141008T1501Z_archives-private.pem archives-private.pem
+    sudo ln -s 2014/20141008T1501Z_archives-public.pem archives-public.pem
 
 Copy the public key to the relevant
 [configuration item](https://github.com/sakaal/com.example.main_ansible/blob/master/group_vars/all)
@@ -91,14 +102,19 @@ The same location and naming conventions are nevertheless used for clarity.
 
     (fqdn)_(label).(extension)
 
-These may be symbolic links to the time-stamped key files.
+These may be symbolic links to the time-stamped key files:
 
     etc/pki/archives/archives-public.pem
     etc/pki/archives/archives-private.pem
+
+Only the current client keys are needed:
+
     etc/pki/archives/client/guest.host.example.com_backup-client-public.pem
     etc/pki/archives/client/guest.host.example.com_backup-client-private.pem
 
 #### All keys ####
+
+Historical archives keys may be needed for access to old data.
 
     (fqdn)_(timestamp)_(label).(extension)
 
@@ -106,8 +122,6 @@ Example:
 
     etc/pki/archives/2013/20131231T0000Z_archives-public.pem
     etc/pki/archives/2013/20131231T0000Z_archives-private.pem
-    etc/pki/archives/2013/client/guest.host.example.com_20131231T0000Z_backup-client-public.pem
-    etc/pki/archives/2013/client/guest.host.example.com_20131231T0000Z_backup-client-private.pem
 
 ## References ##
 
