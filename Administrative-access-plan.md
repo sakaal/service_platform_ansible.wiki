@@ -19,7 +19,7 @@ The service administrators must have personal PGP/GPG keys.
 
 The trusted GPG public keys must be listed in the main configuration inventory
 that is private to a service instance. The list of
-[trusted GPG keys](https://github.com/sakaal/com.example.main_ansible/blob/master/group_vars/all)
+[trusted GPG keys](https://github.com/sakaal/com.example_main_ansible/blob/master/group_vars/all)
 is also the authoritative list of service administrators.
 
 The following details are required for each administrative contact:

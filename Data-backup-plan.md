@@ -75,7 +75,7 @@ Service platform | service_platform_ansible | https://github.com/sakaal/service_
 
 Purpose | CMDB template | URL
 ---|---|---
-Main inventory | com.example_main_ansible | https://github.com/sakaal/com.example.main_ansible
+Main inventory | com.example_main_ansible | https://github.com/sakaal/com.example_main_ansible
 Administrative access&nbsp;control inventory | com.example_bastion_ansible | https://github.com/sakaal/com.example_bastion_ansible
 
 ### Application data archives ###

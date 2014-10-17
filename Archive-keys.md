@@ -86,7 +86,7 @@ according to the naming convention.
     sudo ln -s 2014/20141008T1501Z_archives-public.pem archives-public.pem
 
 Copy the public key to the relevant
-[configuration item](https://github.com/sakaal/com.example.main_ansible/blob/master/group_vars/all)
+[configuration item](https://github.com/sakaal/com.example_main_ansible/blob/master/group_vars/all)
 in the main configuration repository.
 
 The configuration item for
