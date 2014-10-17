@@ -97,7 +97,7 @@ Hardware virtualization (hypervisor) | Linux KVM, libvirt | Red Hat | Linux
 
 Purpose                             | Implementation | Affiliation or provider            | Dependencies
 ------------------------------------|----------------|------------------------------------|--------------
-Relational database | [PostgreSQL](PostgreSQL), [SQL&nbsp;Commands](www.postgresql.org/docs/devel/static/reference.html) | Software in the Public Interest, Inc. | SQL
+Relational database | PostgreSQL, [SQL&nbsp;Commands](http://www.postgresql.org/docs/devel/static/reference.html) | Software in the Public Interest, Inc. | SQL
 Programming language                | [Java](Java)   | Oracle                             |
 Software project management, comprehension and build automation | Maven | Apache Software Foundation | Java
 Continuous Integration (CI) | Jenkins CI | Software in the Public Interest, Inc. | Java
