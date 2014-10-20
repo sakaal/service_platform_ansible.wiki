@@ -27,6 +27,22 @@ The graph of transitive dependencies is significantly deeper.
 TODO: Currently this page mixes the relevant specifications and their current
 implementations a bit. This will be clarified soon.
 
+## Glossary
+
+### Acronyms
+
+Acronym | Description                                        | URL
+--------|----------------------------------------------------|---------------------------------
+ANSI    | The Apache Software Foundation                     | https://www.apache.org/
+ASF     | The American National Standards Institute          | https://www.ansi.org/
+FSF     | The Free Software Foundation                       | https://www.fsf.org/
+IEEE    | Institute of Electrical and Electronics Engineers  | https://www.ieee.org/
+IETF    | The Internet Engineering Task Force                | https://www.ietf.org/
+IS      | The Internet Society                               | https://www.internetsociety.org/
+ISO     | The International Organization for Standardization | https://www.iso.org/
+SFC     | Software Freedom Conservancy                       | https://sfconservancy.org/
+W3C     | The World Wide Web Consortium                      | https://www.w3.org/
+
 ## Specifications
 
 A basic understanding of the following technologies and specifications is
@@ -86,14 +102,16 @@ Secure Shell (SSH)                              | OpenSSH | The OpenBSD Foundati
 
 #### Internet Mail
 
-Mail submission and transfer (MSA, MTA)       | Postfix                              | Wietse Venema, IBM research |
-Electronic mail filtering                     | Amavis                               | |
-Email virus scanning                          | ClamAV                               | |
-Sender Policy Framework (SPF)                 | DynECT API to manage SPF TXT records | |
-Domain Keys Identified Mail (DKIM)            | OpenDKIM                             | |
-Virus definition updates                      | Freshclam                            | |
-Unsolicited mail filtering                    | Apache SpamAssassin                  | ASF |
-Email client for administrative and test use  | Alpine                               | University of Washington |
+Purpose                                      | Implementation                  | Affiliation or provider | Dependencies
+---------------------------------------------|--------------------------------------|-----------------------------|----
+Mail submission and transfer (MSA, MTA)      | Postfix                              | Wietse Venema, IBM research |
+Electronic mail filtering                    | Amavis                               |                             |
+Email virus scanning                         | ClamAV                               |                             |
+Sender Policy Framework (SPF)                | DynECT API to manage SPF TXT records |                             |
+Domain Keys Identified Mail (DKIM)           | OpenDKIM                             |                             |
+Virus definition updates                     | Freshclam                            |                             |
+Unsolicited mail filtering                   | Apache SpamAssassin                  | ASF                         |
+Email client for administrative and test use | Alpine                               | University of Washington    |
 
 ### IETF References
 
@@ -200,17 +218,3 @@ Application server                            | Wildfly (coming)                
 Purpose                               | Implementation | Affiliation or provider          | Dependencies
 --------------------------------------|----------------|----------------------------------|--------------
 Single-page web application framework | AngularJS      | Google                           | JavaScript
-
-## Acronyms
-
-Acronym | Description                                        | URL
---------|----------------------------------------------------|---------------------------------
-ANSI    | The Apache Software Foundation                     | https://www.apache.org/
-ASF     | The American National Standards Institute          | https://www.ansi.org/
-FSF     | The Free Software Foundation                       | https://www.fsf.org/
-IEEE    | Institute of Electrical and Electronics Engineers  | https://www.ieee.org/
-IETF    | The Internet Engineering Task Force                | https://www.ietf.org/
-IS      | The Internet Society                               | https://www.internetsociety.org/
-ISO     | The International Organization for Standardization | https://www.iso.org/
-SFC     | Software Freedom Conservancy                       | https://sfconservancy.org/
-W3C     | The World Wide Web Consortium                      | https://www.w3.org/
