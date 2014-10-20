@@ -19,6 +19,14 @@ See also the service catalog (coming).
 
 1. **Intellectual property (IP) and license management**
 
+Dependencies are identified within the immediate scope of the service management
+process. This means that the source code contains direct references to all the
+items listed in this document.
+The graph of transitive dependencies is significantly deeper.
+
+TODO: Currently this page mixes the relevant specifications and their current
+implementations a bit. This will be clarified soon.
+
 ## Specifications
 
 A basic understanding of the following technologies and specifications is
@@ -26,22 +34,22 @@ necessary for the design, transition, and operation of a service instance.
 
 Purpose                             | Specification | Affiliation or provider               | Dependencies
 ------------------------------------|--------------|----------------------------------------|--------------
-Character encoding                  | ASCII, ANSI X3.4 | The American National Standards Institute |
+Character encoding                  | ASCII, ANSI X3.4 | ANSI |
 Character encoding                  | ISO/IEC 8859 | International Standard Organization    | ASCII
 Encoding, representation and handling of text | Unicode | The Unicode Consortium            | ASCII
 Universal Character Set (UCS)       | ISO/IEC 10646 | International Standard Organization   | Unicode
-UCS Transformation Format 8-bit (UTF-8) | RFC&nbsp;3629 | The Internet Society                   | UCS, Unicode
-Syntax specification | Augmented Backus-Naur Form (BNF), [RFC&nbsp;5234](http://tools.ietf.org/html/rfc5234) |The Internet Society | US-ASCII, Unicode
+UCS Transformation Format 8-bit (UTF-8) | RFC&nbsp;3629 | IS                   | UCS, Unicode
+Syntax specification | Augmented Backus-Naur Form (BNF), [RFC&nbsp;5234](http://tools.ietf.org/html/rfc5234) | IS | US-ASCII, Unicode
 [Regular expression](http://en.wikipedia.org/wiki/Regular_expression) (regex) | Several (grep, sed, Gnulib, Perl, Python, Tcl, PostgreSQL, Java, JavaScript, ...) | [Regex&nbsp;info](http://www.regular-expressions.info/tools.html) | BNF, Unicode
-Human-readable data interchange | JavaScript Object Notation (JSON), RFC&nbsp;4627 | The Internet Society | UTF-8
+Human-readable data interchange | JavaScript Object Notation (JSON), RFC&nbsp;4627 | IS | UTF-8
 Human friendly data serialization standard | YAML | Oren Ben-Kiki, Clark Evans, Ingy döt Net | UTF-8
-Uniform resource identifier | URI, [RFC&nbsp;3986](http://tools.ietf.org/html/rfc3986) | The Internet Society | DNS, IP, TCP, UDP, SCTP, UTF-8
-Cascading Style Sheets (CSS) | [CSS](http://www.w3.org/Style/CSS/) [Level&nbsp;2](http://www.w3.org/TR/CSS2/) | World Wide Web Consortium (W3C) | HTML, XML, UCS, Unicode, URI, MIME, HTTP, DOM, SGML, sRGB, PNG, SVG, [more...](http://www.w3.org/TR/CSS2/refs.html#normative)
-Extensible Markup Language (XML)    | XML           | World Wide Web Consortium (W3C)       | (SGML)
-HyperText Markup Language (HTML)    | [HTML5](http://www.w3.org/TR/html5/), [HTML 4.01](http://www.w3.org/TR/html401/), ISO/IEC 15445 | World Wide Web Consortium (W3C) | URI, CSS
-Distributed hypermedia application protocol | Hypertext Transfer Protocol (HTTP), RFCs&nbsp;[7230](http://tools.ietf.org/html/rfc7230), [7231](http://tools.ietf.org/html/rfc7231), [7232](http://tools.ietf.org/html/rfc7232), [7233](http://tools.ietf.org/html/rfc7233), [7234](http://tools.ietf.org/html/rfc7234), and [7235](http://tools.ietf.org/html/rfc7235) | World Wide Web Consortium (W3C) | TCP, HTML, URI
+Uniform resource identifier | URI, [RFC&nbsp;3986](http://tools.ietf.org/html/rfc3986) | IS | DNS, IP, TCP, UDP, SCTP, UTF-8
+Cascading Style Sheets (CSS) | [CSS](http://www.w3.org/Style/CSS/) [Level&nbsp;2](http://www.w3.org/TR/CSS2/) | W3C | HTML, XML, UCS, Unicode, URI, MIME, HTTP, DOM, SGML, sRGB, PNG, SVG, [more...](http://www.w3.org/TR/CSS2/refs.html#normative)
+Extensible Markup Language (XML)    | XML           | W3C       | (SGML)
+HyperText Markup Language (HTML)    | [HTML5](http://www.w3.org/TR/html5/), [HTML 4.01](http://www.w3.org/TR/html401/), ISO/IEC 15445 | W3C | URI, CSS
+Distributed hypermedia application protocol | Hypertext Transfer Protocol (HTTP), RFCs&nbsp;[7230](http://tools.ietf.org/html/rfc7230), [7231](http://tools.ietf.org/html/rfc7231), [7232](http://tools.ietf.org/html/rfc7232), [7233](http://tools.ietf.org/html/rfc7233), [7234](http://tools.ietf.org/html/rfc7234), and [7235](http://tools.ietf.org/html/rfc7235) | W3C | TCP, HTML, URI
 Database query language           | SQL, ISO/IEC 9075 | International Standard Organization | SQL
-Web API architecture | Representational state transfer (REST) | World Wide Web Consortium (W3C) | HTTP
+Web API architecture | Representational state transfer (REST) | W3C | HTTP
 
 ## Internet protocols
 
@@ -52,7 +60,7 @@ necessary for the operation and maintenance of a service instance.
 
 Purpose                             | Implementation | Affiliation or provider               | Dependencies
 ------------------------------------|----------------|---------------------------------------|--------------
-Media Access Control (MAC)          | | |
+Media Access Control (MAC)          | NIC, libvirt |  IEEE 802 |
 
 ### Internet layer
 
@@ -69,12 +77,66 @@ Transport Layer Security (TLS)      | OpenSSL        | The OpenSSL Project      
 
 ### Application layer
 
-Purpose                                    | Implementation | Affiliation or provider        | Dependencies
--------------------------------------------|----------------|--------------------------------|--------------
-Dynamic Host Configuration Protocol (DHCP) | | |
-Domain Name System (DNS)                   | | |
-DNS Security Extensions (DNSSEC)           | | |
-Secure Shell (SSH)                         | OpenSSH | The OpenBSD Foundation | [Specs](http://www.openssh.com/specs.html)
+Purpose                                         | Implementation | Affiliation or provider        | Dependencies
+------------------------------------------------|----------------|--------------------------------|--------------
+Domain Name System (DNS)                        | DynECT Managed DNS | Dyn |
+Domain Name System Security Extensions (DNSSEC) | DynECT Managed DNS | Dyn |
+Dynamic Host Configuration Protocol (DHCP)      | dnsmasq (libvirt) | Red Hat |
+Secure Shell (SSH)                              | OpenSSH | The OpenBSD Foundation | [Specs](http://www.openssh.com/specs.html)
+
+#### Internet Mail
+
+Mail submission and transfer (MSA, MTA)       | Postfix                              | Wietse Venema, IBM research |
+Electronic mail filtering                     | Amavis                               | |
+Email virus scanning                          | ClamAV                               | |
+Sender Policy Framework (SPF)                 | DynECT API to manage SPF TXT records | |
+Domain Keys Identified Mail (DKIM)            | OpenDKIM                             | |
+Virus definition updates                      | Freshclam                            | |
+Unsolicited mail filtering                    | Apache SpamAssassin                  | ASF |
+Email client for administrative and test use  | Alpine                               | University of Washington |
+
+### IETF References
+
+#### Domain Name System (DNS)
+
+Reference | Title
+----------|-------
+[RFC 1034](http://tools.ietf.org/html/rfc1034) | Domain Names - Concepts and Facilities
+[RFC 1035](http://tools.ietf.org/html/rfc1035) | Domain Names - Implementation and Specification
+
+#### Domain Name System Security Extensions (DNSSEC)
+
+* http://www.dnssec.net/
+
+Reference | Title
+----------|-------
+[RFC 2536](http://tools.ietf.org/html/rfc2536) | DSA KEYs and SIGs in the Domain Name System (DNS)
+[RFC 2539](http://tools.ietf.org/html/rfc2539) | Storage of Diffie-Hellman Keys in the Domain Name System (DNS)
+[RFC 3110](http://tools.ietf.org/html/rfc3110) | RSA/SHA-1 SIGs and RSA KEYs in the Domain Name System (DNS)
+[RFC 3225](http://tools.ietf.org/html/rfc3225) | Indicating Resolver Support of DNSSEC
+[RFC 3226](http://tools.ietf.org/html/rfc3226) | DNSSEC and IPv6 A6 aware server/resolver message size requirements
+[RFC 4033](http://tools.ietf.org/html/rfc4033) | DNS Security Introduction and Requirements
+[RFC 4034](http://tools.ietf.org/html/rfc4034) | Resource Records for the DNS Security Extensions
+[RFC 4035](http://tools.ietf.org/html/rfc4035) | Protocol Modifications for the DNS Security Extensions
+[RFC 4398](http://tools.ietf.org/html/rfc4398) | Storing Certificates in the Domain Name System (DNS)
+[RFC 4470](http://tools.ietf.org/html/rfc4470) | Minimally Covering NSEC Records and DNSSEC On-line Signing
+[RFC 6014](http://tools.ietf.org/html/rfc6014) | Cryptographic Algorithm Identifier Allocation for DNSSEC
+[RFC 5155](http://tools.ietf.org/html/rfc5155) | DNS Security (DNSSEC) Hashed Authenticated Denial of Existence
+[RFC 5702](http://tools.ietf.org/html/rfc5702) | Use of SHA-2 Algorithms with RSA in DNSKEY and RRSIG Resource Records for DNSSEC
+[RFC 5933](http://tools.ietf.org/html/rfc5933) | Use of GOST Signature Algorithms in DNSKEY and RRSIG Resource Records for DNSSEC
+[RFC 6840](http://tools.ietf.org/html/rfc6840) | Clarifications and Implementation Notes for DNS Security (DNSSEC)
+[RFC 6944](http://tools.ietf.org/html/rfc6944) | Applicability Statement: DNS Security (DNSSEC) DNSKEY Algorithm Implementation Status
+
+#### Internet Mail
+
+Reference                                      | Title (and abbreviations)                              | Dependencies
+-----------------------------------------------|--------------------------------------------------------|----------------
+[RFC 2142](http://tools.ietf.org/html/rfc2142) | Mailbox names for common services, roles and functions | SMTP, DNS, HTTP
+[RFC 5321](http://tools.ietf.org/html/rfc5321) | Simple Mail Transfer Protocol (SMTP)                   |
+[RFC 5322](http://tools.ietf.org/html/rfc5322) | Internet Message Format (IMF)                          |
+[RFC 6376](http://tools.ietf.org/html/rfc6376) | DomainKeys Identified Mail (DKIM)                      | IMF
+[RFC 6409](http://tools.ietf.org/html/rfc6409) | Message Submission for Mail                            |
+[RFC 7208](http://tools.ietf.org/html/rfc7208) | Sender Policy Framework (SPF)                          |
 
 ## Applications and components
 
@@ -85,26 +147,70 @@ necessary for the operation and maintenance of a service instance.
 
 Purpose                              | Implementation | Affiliation or provider                | Dependencies
 -------------------------------------|----------------|----------------------------------------|--------------
-Security and privacy | GNU Privacy Guard (GPG), OpenPGP [RFC&nbsp;4880](http://tools.ietf.org/html/rfc4880) | GNU Project |
+Security and privacy | GNU Privacy Guard (GnuPG, GPG), OpenPGP | FSF                           |
+Command-line interpreter             | Bash           | FSF                                    | Grep, Sed
+Command-line plain-text search       | Grep           | FSF                                    | Bash, Sed
+Text stream editing                  | Sed            | FSF                                    | Bash, Grep
+Data compression                     | Gzip           | FSF                                    | Bash, Grep, Sed
 Configuration management             | Ansible        | AnsibleWorks                           | SSH, YAML, JSON
-Distributed version control          | Git            | Software Freedom Conservancy           | SSH, HTTP
+Distributed revision control         | Git            | SFC                                    | SSH, HTTP
 Operating system kernel              | Linux          | The Linux Foundation                   |
-Distribution package management      | Yellowdog Updater, Modified (yum) | Seth Vidal          | Python
-Operating system (OS)                | CentOS         | The CentOS Project (Red Hat)           | Linux, yum
-Hardware virtualization (hypervisor) | Linux KVM, libvirt | Red Hat | Linux
+Data transfer                        | cURL           | Haxx, Daniel Stenberg, Mozilla         |
+Distribution package management      | RPM Package Manager (RPM) | Red Hat                     | Bash, cURL
+Distribution package management      | Yellowdog Updater, Modified (yum) | Seth Vidal          | Python, RPM, Bash
+Operating System (OS)                | CentOS         | The CentOS Project (Red Hat)           | Linux, yum
+Hardware virtualization (hypervisor) | Linux Kernel-based Virtual Machine (KVM), libvirt | Red Hat | Linux
+Virtualization management            | libvirt        | Red Hat                                | Linux
+
+#### IETF References
+
+Reference | Title
+----------|-------
+[RFC&nbsp;4880](http://tools.ietf.org/html/rfc4880) | OpenPGP Message Format
+
+
 
 ### Platform components
 
 Purpose                             | Implementation | Affiliation or provider            | Dependencies
 ------------------------------------|----------------|------------------------------------|--------------
 Relational database | PostgreSQL, [SQL&nbsp;Commands](http://www.postgresql.org/docs/devel/static/reference.html) | Software in the Public Interest, Inc. | SQL
+File transfer                       | lftp           |                                    | SFTP
 Programming language                | [Java](Java)   | Oracle                             |
-Software project management, comprehension and build automation | Maven | Apache Software Foundation | Java
+Software project management, comprehension and build automation | Maven | ASF | Java
 Continuous Integration (CI) | Jenkins CI | Software in the Public Interest, Inc. | Java
 Java API for RESTful Web Services (JAX-RS) implementation | RESTEasy [Docs](http://docs.jboss.org/resteasy/docs/) [Examples](https://github.com/resteasy/Resteasy/tree/master/jaxrs/examples) | Red Hat | JBoss, JAX-RS
+Job scheduling                                | Systemd Calendar Timers, Cron        | |
+Network security                              | FirewallD                            | |
+Backup data encryption                        | OpenSSL                              | |
+Backup data storage, online, on-site          | Hetzner server backup space          | |
+Backup data storage, offline, off-site        | Private (service administrators)     | |
+Digital certificates                          | ITU-T Recommendation X.509           | |
+Certificate Authority (CA)                    | Any                                  | |
+Web server                                    | Apache HTTP Server                   | |
+Application Virtual Machine                   | Oracle Java                          | |
+Software artifact management                  | Sonatype Nexus OSS                   | |
+Continuous Integration (CI)                   | Jenkins CI                           | |
+Relational Database Management System (RDBMS) | PostgreSQL                           | |
+Release management                            | Apache Maven (coming)                | |
+Application server                            | Wildfly (coming)                     | |
 
 ### Web User Experience (UX)
 
 Purpose                               | Implementation | Affiliation or provider          | Dependencies
 --------------------------------------|----------------|----------------------------------|--------------
 Single-page web application framework | AngularJS      | Google                           | JavaScript
+
+## Acronyms
+
+Acronym | Description                                        | URL
+--------|----------------------------------------------------|---------------------------------
+ANSI    | The Apache Software Foundation                     | https://www.apache.org/
+ASF     | The American National Standards Institute          | https://www.ansi.org/
+FSF     | The Free Software Foundation                       | https://www.fsf.org/
+IEEE    | Institute of Electrical and Electronics Engineers  | https://www.ieee.org/
+IETF    | The Internet Engineering Task Force                | https://www.ietf.org/
+IS      | The Internet Society                               | https://www.internetsociety.org/
+ISO     | The International Organization for Standardization | https://www.iso.org/
+SFC     | Software Freedom Conservancy                       | https://sfconservancy.org/
+W3C     | The World Wide Web Consortium                      | https://www.w3.org/
