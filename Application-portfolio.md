@@ -218,3 +218,35 @@ Application server                            | Wildfly (coming)                
 Purpose                               | Implementation | Affiliation or provider          | Dependencies
 --------------------------------------|----------------|----------------------------------|--------------
 Single-page web application framework | AngularJS      | Google                           | JavaScript
+
+## Notes
+
+### Find software packages referenced by the configuration
+
+Run these commands in the parent directory that contains
+your local working copies of all the CMDB repositories.
+
+1. The following command line finds references to every word mentioned
+   in any text file (except hidden files) in any of the CMDB directories:
+
+        find bastion_ansible service_infra_ansible service_platform_ansible\
+         -not -path "*/.*" -type f -exec grep -ZIl . '{}' \;\
+         | xargs -0 cat | sed "s/[^[:alnum:]_-]\+/\n/g"\
+         | xargs -n1 | sed -e 's/[^[:space:]_-]\{24,\}//'\
+         -e 's/^[^[:alpha:]]*$//g' -e 's/^-[^-].*$//'\
+         -e 's/^[_-]\+//' -e 's/[_-]\+$//'\
+         | sort -f | uniq -i > words.txt
+   * Very long individual words and lines without any letters are dropped.
+   * Lines starting with a single hyphen are dropped.
+   * Leading and trailing hyphens and underscores are trimmed.
+
+1. The next command creates a list of unique names
+   of all available software packages:
+
+        repoquery --qf '%{name}' -a | sort -f | uniq -i > available.txt
+
+1. Now you can find lines that appear in both the above files:
+
+        sort -f words.txt available.txt | uniq -id
+   * This gives a short list of references to check manually.
+   * Note that the list is likely to contain many false matches.
