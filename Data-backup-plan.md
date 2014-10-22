@@ -137,10 +137,10 @@ The following access credentials are needed:
   * ACS sensitive data management
     * Administrative access to the online service
 * **Removable media** file system encryption
-* **Secure offline host** (SOH)
-  * SOH file system encryption
-  * SOH user account
-  * SOH secret data management
+* **Secure offline host** (SECOH)
+  * SECOH file system encryption
+  * SECOH user account
+  * SECOH secret data management
     * Archives private keys of the times when the archives were encrypted
 
 Restoration of application data from encrypted archive files

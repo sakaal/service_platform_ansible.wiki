@@ -1,4 +1,4 @@
-A *secure offline host* is a high-security computing node
+A *secure offline host* (SECOH) is a high-security computing node
 for the storage and processing of confidential data.
 The secure host comprises a *main unit* and a set of detachable
 *memory devices* that are equally critical to the overall system security.

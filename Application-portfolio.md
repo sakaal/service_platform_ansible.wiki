@@ -39,7 +39,10 @@ Acronym  | Description                                        | URI
 ---------|----------------------------------------------------|---------------------------------
 ANSI     | The American National Standards Institute          | https://www.ansi.org/
 ASF      | The Apache Software Foundation                     | https://www.apache.org/
+fd.o     | freedesktop.org community                          | http://www.freedesktop.org/wiki/
 FSF      | The Free Software Foundation                       | https://www.fsf.org/
+GNOME    | The GNOME Project                                  | https://www.gnome.org/
+GNU      | The GNU Project, GNU's Not Unix                    | https://www.gnu.org/
 IANA     | Internet Assigned Numbers Authority                | https://www.iana.org/
 IEC      | International Electrotechnical Commission          | http://www.iec.ch/
 IEEE     | Institute of Electrical and Electronics Engineers  | https://www.ieee.org/
@@ -52,6 +55,8 @@ NIST     | National Institute of Standards and Technology     | https://www.nist
 RIPE NCC | Réseaux IP Européens Network Coordination Centre   | https://www.ripe.net/
 SFC      | Software Freedom Conservancy                       | https://sfconservancy.org/
 W3C      | The World Wide Web Consortium                      | https://www.w3.org/
+XDG      | (X Desktop Group) freedesktop.org mailing list     | http://www.freedesktop.org/wiki/
+X.Org    | X.Org Foundation                                   | http://www.x.org/wiki/
 
 ### Acronyms
 
@@ -59,9 +64,12 @@ Acronym  | Meaning
 ---------|----------------------------------------------------
 ABNF     | Augmented Backus–Naur Form
 ACPI     | Advanced Configuration and Power Interface
+AGPL     | Affero General Public License
 API      | Application Programming Interface
 ASCII    | American Standard Code for Information Interchange
+ASL      | Apache Software License
 AV       | Anti-Virus
+Base64   | A binary-to-text encoding scheme
 BIND     | Berkeley Internet Name Domain
 BNF      | Backus-Naur Form
 BSD      | Berkeley Software Distribution
@@ -86,10 +94,16 @@ DSA      | Digital Signature Algorithm
 EAR      | Java Enterprise Archive
 EJB      | Enterprise JavaBeans
 FTP      | File Transfer Protocol
-GNU      | GNU Project, GNU's Not Unix 
+GNOME    | (GNU Network Object Model Environment) A desktop environment
 GnuPG    | GNU Privacy Guard
 GPG      | GNU Privacy Guard
+GPL      | GNU General Public License
+GPLv2    | GNU General Public License version 2
+GPLv3    | GNU General Public License version 3
+GRUB     | GNU Grand Unified Bootloader
+GZIP     | GNU data compression program and file format
 HAVEGE   | Hardware Volatile Entropy Gathering and Expansion
+HDD      | Hard Disk Drive
 HTML     | HyperText Markup Language
 HTTP     | Hypertext Transfer Protocol
 IMF      | Internet Message Format
@@ -100,6 +114,7 @@ IPC      | Interprocess Communication
 JAR      | Java Archive
 JAX-RS   | Java API for RESTful Services
 JCP      | Java Community Process
+JEE      | Java Platform, Enterprise Edition
 JS       | JavaScript
 JSON     | JavaScript Object Notation
 JSR      | Java Specification Request
@@ -107,6 +122,9 @@ KSK      | DNSSEC Key Signing Key
 KVM      | Linux Kernel-based Virtual Machine
 LAN      | Local Area Network
 LFTP     | Lukyanov's File Transfer Program
+LGPL     | GNU Lesser General Public License
+LUKS     | Linux Unified Key Setup
+LVM      | Logical Volume Management
 MAC      | Media Access Control
 MIME     | Multi-Purpose Internet Mail Extensions
 MSA      | Mail Submission Agent
@@ -114,15 +132,20 @@ MTA      | Mail Transfer Agent
 NIC      | Network Interface Controller
 *NIX     | UNIX-like operating systems
 NSEC     | DNSSEC next secure record
+NTP      | Network Time Protocol
 OS       | Operating System
 OSGi     | Java Open Services Gateway initiative
 OSS      | Open Source Software
+PAM      | Pluggable Authentication Modules
+PD       | Public Domain
+PEM      | Privacy Enhanced Mail Base64-encoded container format
 PGSQL    | PostgreSQL
 PSQL     | PostgreSQL interactive terminal 
 PKI      | Public Key Infrastructure
 PMI      | Privilege Management Infrastructure
 PNG      | Portable Network Graphics
 POJO     | Plain Old Java Object
+POSIX    | Portable Operating System Interface
 RDBMS    | Relational Database Management System
 REST     | Representational State Transfer
 RFC      | Request for Comments
@@ -134,6 +157,8 @@ RRSIG    | DNSSEC record set signature
 RSA      | Rivest-Shamir-Adleman algorithm
 SCM      | Source Code Management
 SCTP     | Stream Control Transmission Protocol
+SD       | Secure Digital memory card
+SELinux  | Security-Enhanced Linux
 SFTP     | Secure File Transfer Protocol
 SGML     | Standard Generalized Markup Language
 SHA      | Secure Hash Algorithm
@@ -146,6 +171,7 @@ SKMS     | Service Knowledge Management System
 SSH      | Secure Shell
 SSL      | Secure Sockets Layer
 SVG      | Scalable Vector Graphics
+TAR      | (Tape Archive) GNU file archiving program and file format
 TCP      | Transmission Control Protocol
 TLS      | Transport Layer Security
 TXT      | Doman Name System Text record
@@ -153,6 +179,7 @@ UCS      | Universal Character Set
 UDP      | User Datagram Protocol
 UNIX     | Uniplexed Information and Computing Service
 US-ASCII | IANA preferred name for ASCII
+USB      | Universal Serial Bus
 URI      | Uniform Resource Identifier
 URL      | Uniform Resource Locator
 UTC      | Coordinated Universal Time
@@ -163,6 +190,8 @@ VPN      | Virtual Private Network
 WAN      | Wide Area Network
 WAR      | Java Web application Archive
 WWW      | World Wide Web
+X        | X Window System
+X11      | X Window System protocol version 11
 X.500    | An ITU-T directory services standard
 X.509    | An ITU-T PKI and PMI standard
 XML      | Extensible Markup Language
@@ -172,6 +201,15 @@ YAML     | Yet Another Markup Language
 YUM      | Yellowdog Updater, Modified
 ZIP      | (Refers to speed) An archive file format with lossless compression 
 ZSK      | DNSSEC Zone Signing Key
+
+### Service management
+
+Acronyms specific to the service management process described in this wiki:
+
+Acronym  | Meaning
+---------|----------------------------------------------------
+ACS      | Administrative Client System
+SECOH    | Secure Offline Host
 
 ## Specifications
 
@@ -301,7 +339,7 @@ Text stream editing                  | Sed            | FSF                     
 Data compression                     | Gzip           | FSF                                    | Bash, Grep, Sed
 Configuration management             | Ansible        | AnsibleWorks                           | SSH, YAML, JSON
 Distributed revision control, SCM    | Git            | SFC                                    | SSH, HTTP
-Operating system kernel              | Linux          | The Linux Foundation                   |
+Operating system kernel              | [Linux](https://www.kernel.org/) | The Linux Foundation |
 Data transfer                        | cURL           | Haxx, Daniel Stenberg, Mozilla         |
 Distribution package management      | RPM Package Manager (RPM) | Red Hat                     | Bash, cURL
 Distribution package management      | Yellowdog Updater, Modified (yum) | Seth Vidal          | Python, RPM, Bash
@@ -320,8 +358,8 @@ Reference | Title
 Purpose                             | Implementation | Affiliation or provider            | Dependencies
 ------------------------------------|----------------|------------------------------------|--------------
 Relational database | PostgreSQL, [SQL&nbsp;Commands](http://www.postgresql.org/docs/devel/static/reference.html) | Software in the Public Interest, Inc. | SQL
-File transfer                       | LFTP           |                                    | SFTP
-Programming language                | [Java](Java)   | Oracle                             |
+File transfer                       | [LFTP](http://lftp.yar.ru/) |                       | SFTP
+Programming language                | Java           | Oracle                             |
 Software project management, comprehension and build automation | Maven | ASF | Java
 Continuous Integration (CI) | Jenkins CI | Software in the Public Interest, Inc. | Java
 Java API for RESTful Web Services (JAX-RS) implementation | RESTEasy [Docs](http://docs.jboss.org/resteasy/docs/) [Examples](https://github.com/resteasy/Resteasy/tree/master/jaxrs/examples) | Red Hat | JBoss, JAX-RS
@@ -338,7 +376,7 @@ Software artifact management                  | Sonatype Nexus OSS              
 Continuous Integration (CI)                   | Jenkins CI                           | |
 Relational Database Management System (RDBMS) | PostgreSQL                           | |
 Release management                            | Apache Maven (coming)                | |
-Application server                            | Wildfly (coming)                     | |
+Application server                            | WildFly (coming)                     | |
 
 ### Web User Experience (UX)
 
