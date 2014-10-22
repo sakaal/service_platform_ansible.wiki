@@ -62,6 +62,7 @@ X.Org    | X.Org Foundation                                   | http://www.x.org
 
 Acronym  | Meaning
 ---------|----------------------------------------------------
+7z       | An archive file format with LZMA compression
 ABNF     | Augmented Backus–Naur Form
 ACPI     | Advanced Configuration and Power Interface
 AGPL     | Affero General Public License
@@ -73,6 +74,8 @@ Base64   | A binary-to-text encoding scheme
 BIND     | Berkeley Internet Name Domain
 BNF      | Backus-Naur Form
 BSD      | Berkeley Software Distribution
+BWT      | Burrows–Wheeler transform, a block-sorting data compression algorithm
+bzip2    | A data compression program and file format with BWT and Huffman coding
 CentOS   | Community Enterprise Operating System
 CA       | Certificate Authority
 CI       | Configuration Item
@@ -113,18 +116,24 @@ IPv6     | Internet Protocol version 6
 IPC      | Interprocess Communication
 JAR      | Java Archive
 JAX-RS   | Java API for RESTful Services
+JCL      | Java Class Library
 JCP      | Java Community Process
+JDK      | Java Development Kit 
 JEE      | Java Platform, Enterprise Edition
+JRE      | Java Runtime Environment 
 JS       | JavaScript
 JSON     | JavaScript Object Notation
 JSR      | Java Specification Request
+JVM      | Java Virtual Machine
 KSK      | DNSSEC Key Signing Key
 KVM      | Linux Kernel-based Virtual Machine
 LAN      | Local Area Network
+LDAP     | Lightweight Directory Access Protocol
 LFTP     | Lukyanov's File Transfer Program
 LGPL     | GNU Lesser General Public License
 LUKS     | Linux Unified Key Setup
 LVM      | Logical Volume Management
+LZMA     | Lempel–Ziv–Markov chain algorithm
 MAC      | Media Access Control
 MIME     | Multi-Purpose Internet Mail Extensions
 MSA      | Mail Submission Agent
@@ -154,7 +163,7 @@ RHEL     | Red Hat Enterprise Linux
 RIR      | Regional Internet Registry
 RPM      | Red Hat Package Manager
 RRSIG    | DNSSEC record set signature
-RSA      | Rivest-Shamir-Adleman algorithm
+RSA      | Rivest–Shamir–Adleman algorithm
 SCM      | Source Code Management
 SCTP     | Stream Control Transmission Protocol
 SD       | Secure Digital memory card
@@ -171,9 +180,11 @@ SKMS     | Service Knowledge Management System
 SSH      | Secure Shell
 SSL      | Secure Sockets Layer
 SVG      | Scalable Vector Graphics
+SysV     | System V
 TAR      | (Tape Archive) GNU file archiving program and file format
 TCP      | Transmission Control Protocol
 TLS      | Transport Layer Security
+TTY      | Teletype (text terminal)
 TXT      | Doman Name System Text record
 UCS      | Universal Character Set
 UDP      | User Datagram Protocol
@@ -394,7 +405,8 @@ your local working copies of all the CMDB repositories.
 1. The following command line finds references to every word mentioned
    in any text file (except hidden files) in any of the CMDB directories:
 
-        find bastion_ansible service_infra_ansible service_platform_ansible\
+        find admin_client bastion_ansible\
+         service_infra_ansible service_platform_ansible\
          -not -path "*/.*" -type f -exec grep -ZIl . '{}' \;\
          | xargs -0 cat | sed "s/[^[:alnum:]_-]\+/\n/g"\
          | xargs -n1 | sed -e 's/[^[:space:]_-]\{24,\}//'\
