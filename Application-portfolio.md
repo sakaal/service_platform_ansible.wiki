@@ -207,9 +207,9 @@ ZSK      | DNSSEC Zone Signing Key
 Acronyms specific to the service management process described in this wiki:
 
 Acronym  | Meaning
----------|----------------------------------------------------
-ACS      | Administrative Client System
-SECOH    | Secure Offline Host
+---------|-----------------------------------------------------------
+ACS      | [Administrative Client System](Administrative access plan)
+SECOH    | [Secure Offline Host](Secure offline host)
 
 ## Specifications
 
