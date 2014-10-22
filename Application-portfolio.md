@@ -35,22 +35,23 @@ Some of the acronyms may have additional meanings in other contexts.
 
 ### Organizations
 
-Acronym | Description                                        | URI
---------|----------------------------------------------------|---------------------------------
-ANSI    | The American National Standards Institute          | https://www.ansi.org/
-ASF     | The Apache Software Foundation                     | https://www.apache.org/
-FSF     | The Free Software Foundation                       | https://www.fsf.org/
-IANA    | Internet Assigned Numbers Authority                | https://www.iana.org/
-IEC     | International Electrotechnical Commission          | http://www.iec.ch/
-IEEE    | Institute of Electrical and Electronics Engineers  | https://www.ieee.org/
-IETF    | The Internet Engineering Task Force                | https://www.ietf.org/
-IS      | The Internet Society                               | https://www.internetsociety.org/
-ISO     | The International Organization for Standardization | https://www.iso.org/
-ITU     | International Telecommunication Union              | https://www.itu.int
-ITU-T   | ITU Telecommunication Standardization Sector       | https://www.itu.int/ITU-T/
-NIST    | National Institute of Standards and Technology     | https://www.nist.gov/
-SFC     | Software Freedom Conservancy                       | https://sfconservancy.org/
-W3C     | The World Wide Web Consortium                      | https://www.w3.org/
+Acronym  | Description                                        | URI
+---------|----------------------------------------------------|---------------------------------
+ANSI     | The American National Standards Institute          | https://www.ansi.org/
+ASF      | The Apache Software Foundation                     | https://www.apache.org/
+FSF      | The Free Software Foundation                       | https://www.fsf.org/
+IANA     | Internet Assigned Numbers Authority                | https://www.iana.org/
+IEC      | International Electrotechnical Commission          | http://www.iec.ch/
+IEEE     | Institute of Electrical and Electronics Engineers  | https://www.ieee.org/
+IETF     | The Internet Engineering Task Force                | https://www.ietf.org/
+IS       | The Internet Society                               | https://www.internetsociety.org/
+ISO      | The International Organization for Standardization | https://www.iso.org/
+ITU      | International Telecommunication Union              | https://www.itu.int
+ITU-T    | ITU Telecommunication Standardization Sector       | https://www.itu.int/ITU-T/
+NIST     | National Institute of Standards and Technology     | https://www.nist.gov/
+RIPE NCC | Réseaux IP Européens Network Coordination Centre   | https://www.ripe.net/
+SFC      | Software Freedom Conservancy                       | https://sfconservancy.org/
+W3C      | The World Wide Web Consortium                      | https://www.w3.org/
 
 ### Acronyms
 
@@ -66,9 +67,12 @@ BNF      | Backus-Naur Form
 BSD      | Berkeley Software Distribution
 CentOS   | Community Enterprise Operating System
 CA       | Certificate Authority
+CI       | Configuration Item
 CI       | Continuous Integration
+CIDR     | Classless Inter-Domain Routing
 CLI      | Command-Line Interface
 CMDB     | Configuration Management Database
+CMS      | Configuration Management System
 CSS      | Cascading Style Sheets
 DBMS     | Database Management System
 D-Bus    | A message bus system for interprocess communication
@@ -90,6 +94,8 @@ HTML     | HyperText Markup Language
 HTTP     | Hypertext Transfer Protocol
 IMF      | Internet Message Format
 IP       | Internet Protocol
+IPv4     | Internet Protocol version 4
+IPv6     | Internet Protocol version 6
 IPC      | Interprocess Communication
 JAR      | Java Archive
 JAX-RS   | Java API for RESTful Services
@@ -106,6 +112,7 @@ MIME     | Multi-Purpose Internet Mail Extensions
 MSA      | Mail Submission Agent
 MTA      | Mail Transfer Agent
 NIC      | Network Interface Controller
+*NIX     | UNIX-like operating systems
 NSEC     | DNSSEC next secure record
 OS       | Operating System
 OSGi     | Java Open Services Gateway initiative
@@ -121,6 +128,7 @@ REST     | Representational State Transfer
 RFC      | Request for Comments
 RGB      | RGB color model (Red, Green, Blue)
 RHEL     | Red Hat Enterprise Linux
+RIR      | Regional Internet Registry
 RPM      | Red Hat Package Manager
 RRSIG    | DNSSEC record set signature
 RSA      | Rivest-Shamir-Adleman algorithm
@@ -134,6 +142,7 @@ SMTP     | Simple Mail Transfer Protocol
 SQL      | Structured Query Language
 SPF      | Sender Policy Framework
 sRGB     | Standard RGB color space
+SKMS     | Service Knowledge Management System
 SSH      | Secure Shell
 SSL      | Secure Sockets Layer
 SVG      | Scalable Vector Graphics
@@ -148,6 +157,7 @@ URI      | Uniform Resource Identifier
 URL      | Uniform Resource Locator
 UTC      | Coordinated Universal Time
 UTF-8    | Universal Character Set Transformation Format 8-bit
+UX       | User Experience
 VM       | Virtual Machine
 VPN      | Virtual Private Network
 WAN      | Wide Area Network
