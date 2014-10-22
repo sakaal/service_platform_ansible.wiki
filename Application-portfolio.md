@@ -29,19 +29,139 @@ implementations a bit. This will be clarified soon.
 
 ## Glossary
 
-### Acronyms
+The terms and their definitions are given in the scope of the service
+management process. All of them are, however, generally recognized.
+Some of the acronyms may have additional meanings in other contexts.
 
-Acronym | Description                                        | URL
+### Organizations
+
+Acronym | Description                                        | URI
 --------|----------------------------------------------------|---------------------------------
-ANSI    | The Apache Software Foundation                     | https://www.apache.org/
-ASF     | The American National Standards Institute          | https://www.ansi.org/
+ANSI    | The American National Standards Institute          | https://www.ansi.org/
+ASF     | The Apache Software Foundation                     | https://www.apache.org/
 FSF     | The Free Software Foundation                       | https://www.fsf.org/
+IANA    | Internet Assigned Numbers Authority                | https://www.iana.org/
+IEC     | International Electrotechnical Commission          | http://www.iec.ch/
 IEEE    | Institute of Electrical and Electronics Engineers  | https://www.ieee.org/
 IETF    | The Internet Engineering Task Force                | https://www.ietf.org/
 IS      | The Internet Society                               | https://www.internetsociety.org/
 ISO     | The International Organization for Standardization | https://www.iso.org/
+ITU     | International Telecommunication Union              | https://www.itu.int
+ITU-T   | ITU Telecommunication Standardization Sector       | https://www.itu.int/ITU-T/
+NIST    | National Institute of Standards and Technology     | https://www.nist.gov/
 SFC     | Software Freedom Conservancy                       | https://sfconservancy.org/
 W3C     | The World Wide Web Consortium                      | https://www.w3.org/
+
+### Acronyms
+
+Acronym  | Meaning
+---------|----------------------------------------------------
+ABNF     | Augmented Backus–Naur Form
+ACPI     | Advanced Configuration and Power Interface
+API      | Application Programming Interface
+ASCII    | American Standard Code for Information Interchange
+AV       | Anti-Virus
+BIND     | Berkeley Internet Name Domain
+BNF      | Backus-Naur Form
+BSD      | Berkeley Software Distribution
+CentOS   | Community Enterprise Operating System
+CA       | Certificate Authority
+CI       | Continuous Integration
+CLI      | Command-Line Interface
+CMDB     | Configuration Management Database
+CSS      | Cascading Style Sheets
+DBMS     | Database Management System
+D-Bus    | A message bus system for interprocess communication
+DKIM     | Domain Keys Identified Mail
+DNS      | Domain Name System
+DNSKEY   | DNSSEC key record
+DNSSEC   | Domain Name System Security Extensions
+DOM      | Document Object Model
+DS       | DNSSEC Delegation Signer record
+DSA      | Digital Signature Algorithm
+EAR      | Java Enterprise Archive
+EJB      | Enterprise JavaBeans
+FTP      | File Transfer Protocol
+GNU      | GNU Project, GNU's Not Unix 
+GnuPG    | GNU Privacy Guard
+GPG      | GNU Privacy Guard
+HAVEGE   | Hardware Volatile Entropy Gathering and Expansion
+HTML     | HyperText Markup Language
+HTTP     | Hypertext Transfer Protocol
+IMF      | Internet Message Format
+IP       | Internet Protocol
+IPC      | Interprocess Communication
+JAR      | Java Archive
+JAX-RS   | Java API for RESTful Services
+JCP      | Java Community Process
+JS       | JavaScript
+JSON     | JavaScript Object Notation
+JSR      | Java Specification Request
+KSK      | DNSSEC Key Signing Key
+KVM      | Linux Kernel-based Virtual Machine
+LAN      | Local Area Network
+LFTP     | Lukyanov's File Transfer Program
+MAC      | Media Access Control
+MIME     | Multi-Purpose Internet Mail Extensions
+MSA      | Mail Submission Agent
+MTA      | Mail Transfer Agent
+NIC      | Network Interface Controller
+NSEC     | DNSSEC next secure record
+OS       | Operating System
+OSGi     | Java Open Services Gateway initiative
+OSS      | Open Source Software
+PGSQL    | PostgreSQL
+PSQL     | PostgreSQL interactive terminal 
+PKI      | Public Key Infrastructure
+PMI      | Privilege Management Infrastructure
+PNG      | Portable Network Graphics
+POJO     | Plain Old Java Object
+RDBMS    | Relational Database Management System
+REST     | Representational State Transfer
+RFC      | Request for Comments
+RGB      | RGB color model (Red, Green, Blue)
+RHEL     | Red Hat Enterprise Linux
+RPM      | Red Hat Package Manager
+RRSIG    | DNSSEC record set signature
+RSA      | Rivest-Shamir-Adleman algorithm
+SCM      | Source Code Management
+SCTP     | Stream Control Transmission Protocol
+SFTP     | Secure File Transfer Protocol
+SGML     | Standard Generalized Markup Language
+SHA      | Secure Hash Algorithm
+SKMS     | Service Knowledge Management System
+SMTP     | Simple Mail Transfer Protocol
+SQL      | Structured Query Language
+SPF      | Sender Policy Framework
+sRGB     | Standard RGB color space
+SSH      | Secure Shell
+SSL      | Secure Sockets Layer
+SVG      | Scalable Vector Graphics
+TCP      | Transmission Control Protocol
+TLS      | Transport Layer Security
+TXT      | Doman Name System Text record
+UCS      | Universal Character Set
+UDP      | User Datagram Protocol
+UNIX     | Uniplexed Information and Computing Service
+US-ASCII | IANA preferred name for ASCII
+URI      | Uniform Resource Identifier
+URL      | Uniform Resource Locator
+UTC      | Coordinated Universal Time
+UTF-8    | Universal Character Set Transformation Format 8-bit
+VM       | Virtual Machine
+VPN      | Virtual Private Network
+WAN      | Wide Area Network
+WAR      | Java Web application Archive
+WWW      | World Wide Web
+X.500    | An ITU-T directory services standard
+X.509    | An ITU-T PKI and PMI standard
+XML      | Extensible Markup Language
+XSL      | Extensible Stylesheet Language
+XSLT     | Extensible Stylesheet Language Transformations
+YAML     | Yet Another Markup Language
+YUM      | Yellowdog Updater, Modified
+ZIP      | (Refers to speed) An archive file format with lossless compression 
+ZSK      | DNSSEC Zone Signing Key
 
 ## Specifications
 
@@ -49,7 +169,7 @@ A basic understanding of the following technologies and specifications is
 necessary for the design, transition, and operation of a service instance.
 
 Purpose                             | Specification | Affiliation or provider               | Dependencies
-------------------------------------|--------------|----------------------------------------|--------------
+------------------------------------|---------------|---------------------------------------|--------------
 Character encoding                  | ASCII, ANSI X3.4 | ANSI |
 Character encoding                  | ISO/IEC 8859 | International Standard Organization    | ASCII
 Encoding, representation and handling of text | Unicode | The Unicode Consortium            | ASCII
@@ -97,7 +217,7 @@ Purpose                                         | Implementation | Affiliation o
 ------------------------------------------------|----------------|--------------------------------|--------------
 Domain Name System (DNS)                        | DynECT Managed DNS | Dyn |
 Domain Name System Security Extensions (DNSSEC) | DynECT Managed DNS | Dyn |
-Dynamic Host Configuration Protocol (DHCP)      | dnsmasq (libvirt) | Red Hat |
+Dynamic Host Configuration Protocol (DHCP)      | Dnsmasq (libvirt) | Red Hat |
 Secure Shell (SSH)                              | OpenSSH | The OpenBSD Foundation | [Specs](http://www.openssh.com/specs.html)
 
 #### Internet Mail
@@ -109,7 +229,7 @@ Electronic mail filtering                    | Amavis                           
 Email virus scanning                         | ClamAV                               |                             |
 Sender Policy Framework (SPF)                | DynECT API to manage SPF TXT records |                             |
 Domain Keys Identified Mail (DKIM)           | OpenDKIM                             |                             |
-Virus definition updates                     | Freshclam                            |                             |
+Virus definition updates                     | Freshclam (clamav-update)            |                             |
 Unsolicited mail filtering                   | Apache SpamAssassin                  | ASF                         |
 Email client for administrative and test use | Alpine                               | University of Washington    |
 
@@ -141,7 +261,6 @@ Reference | Title
 [RFC 6014](http://tools.ietf.org/html/rfc6014) | Cryptographic Algorithm Identifier Allocation for DNSSEC
 [RFC 5155](http://tools.ietf.org/html/rfc5155) | DNS Security (DNSSEC) Hashed Authenticated Denial of Existence
 [RFC 5702](http://tools.ietf.org/html/rfc5702) | Use of SHA-2 Algorithms with RSA in DNSKEY and RRSIG Resource Records for DNSSEC
-[RFC 5933](http://tools.ietf.org/html/rfc5933) | Use of GOST Signature Algorithms in DNSKEY and RRSIG Resource Records for DNSSEC
 [RFC 6840](http://tools.ietf.org/html/rfc6840) | Clarifications and Implementation Notes for DNS Security (DNSSEC)
 [RFC 6944](http://tools.ietf.org/html/rfc6944) | Applicability Statement: DNS Security (DNSSEC) DNSKEY Algorithm Implementation Status
 
@@ -171,7 +290,7 @@ Command-line plain-text search       | Grep           | FSF                     
 Text stream editing                  | Sed            | FSF                                    | Bash, Grep
 Data compression                     | Gzip           | FSF                                    | Bash, Grep, Sed
 Configuration management             | Ansible        | AnsibleWorks                           | SSH, YAML, JSON
-Distributed revision control         | Git            | SFC                                    | SSH, HTTP
+Distributed revision control, SCM    | Git            | SFC                                    | SSH, HTTP
 Operating system kernel              | Linux          | The Linux Foundation                   |
 Data transfer                        | cURL           | Haxx, Daniel Stenberg, Mozilla         |
 Distribution package management      | RPM Package Manager (RPM) | Red Hat                     | Bash, cURL
@@ -186,20 +305,18 @@ Reference | Title
 ----------|-------
 [RFC&nbsp;4880](http://tools.ietf.org/html/rfc4880) | OpenPGP Message Format
 
-
-
 ### Platform components
 
 Purpose                             | Implementation | Affiliation or provider            | Dependencies
 ------------------------------------|----------------|------------------------------------|--------------
 Relational database | PostgreSQL, [SQL&nbsp;Commands](http://www.postgresql.org/docs/devel/static/reference.html) | Software in the Public Interest, Inc. | SQL
-File transfer                       | lftp           |                                    | SFTP
+File transfer                       | LFTP           |                                    | SFTP
 Programming language                | [Java](Java)   | Oracle                             |
 Software project management, comprehension and build automation | Maven | ASF | Java
 Continuous Integration (CI) | Jenkins CI | Software in the Public Interest, Inc. | Java
 Java API for RESTful Web Services (JAX-RS) implementation | RESTEasy [Docs](http://docs.jboss.org/resteasy/docs/) [Examples](https://github.com/resteasy/Resteasy/tree/master/jaxrs/examples) | Red Hat | JBoss, JAX-RS
 Job scheduling                                | Systemd Calendar Timers, Cron        | |
-Network security                              | FirewallD                            | |
+Network security                              | FirewallD                            | | D-Bus
 Backup data encryption                        | OpenSSL                              | |
 Backup data storage, online, on-site          | Hetzner server backup space          | |
 Backup data storage, offline, off-site        | Private (service administrators)     | |
