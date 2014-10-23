@@ -400,7 +400,7 @@ Reference                                       | Title
 [JSR 109](https://jcp.org/en/jsr/detail?id=109) | Implementing Enterprise Web Services
 [JSR 221](https://jcp.org/en/jsr/detail?id=221) | JBDC API Specification
 [JSR 338](https://jcp.org/en/jsr/detail?id=338) | Java Persistence 2.1
-[JSR 919|(https://jcp.org/en/jsr/detail?id=919) | JavaMail
+[JSR 919](https://jcp.org/en/jsr/detail?id=919) | JavaMail
 
 ### Web User Experience (UX)
 
