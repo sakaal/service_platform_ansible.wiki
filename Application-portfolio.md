@@ -120,6 +120,7 @@ JAR      | Java Archive
 JAX-RS   | Java API for RESTful Services
 JCL      | Java Class Library
 JCP      | Java Community Process
+JDBC     | Java Database Connectivity
 JDK      | Java Development Kit 
 JEE      | Java Platform, Enterprise Edition
 JRE      | Java Runtime Environment 
@@ -391,6 +392,15 @@ Continuous Integration (CI)                   | Jenkins CI                      
 Relational Database Management System (RDBMS) | PostgreSQL                           | |
 Release management                            | Apache Maven (coming)                | |
 Application server                            | WildFly (coming)                     | |
+
+#### Java Specification Requests
+
+Reference                                       | Title
+------------------------------------------------|-------------------------------------
+[JSR 109](https://jcp.org/en/jsr/detail?id=109) | Implementing Enterprise Web Services
+[JSR 221](https://jcp.org/en/jsr/detail?id=221) | JBDC API Specification
+[JSR 338](https://jcp.org/en/jsr/detail?id=338) | Java Persistence 2.1
+[JSR 919|(https://jcp.org/en/jsr/detail?id=919) | JavaMail
 
 ### Web User Experience (UX)
 
