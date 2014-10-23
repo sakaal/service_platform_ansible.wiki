@@ -52,6 +52,7 @@ ISO      | The International Organization for Standardization | https://www.iso.
 ITU      | International Telecommunication Union              | https://www.itu.int
 ITU-T    | ITU Telecommunication Standardization Sector       | https://www.itu.int/ITU-T/
 NIST     | National Institute of Standards and Technology     | https://www.nist.gov/
+OG       | The Open Group                                     | https://www.opengroup.org/
 RIPE NCC | Réseaux IP Européens Network Coordination Centre   | https://www.ripe.net/
 SFC      | Software Freedom Conservancy                       | https://sfconservancy.org/
 W3C      | The World Wide Web Consortium                      | https://www.w3.org/
@@ -94,6 +95,7 @@ DNSSEC   | Domain Name System Security Extensions
 DOM      | Document Object Model
 DS       | DNSSEC Delegation Signer record
 DSA      | Digital Signature Algorithm
+DTP      | Distributed Transaction Processing
 EAR      | Java Enterprise Archive
 EJB      | Enterprise JavaBeans
 FTP      | File Transfer Protocol
@@ -205,6 +207,7 @@ X        | X Window System
 X11      | X Window System protocol version 11
 X.500    | An ITU-T directory services standard
 X.509    | An ITU-T PKI and PMI standard
+XA       | Extended Architecture, a distributed transaction processing standard
 XML      | Extensible Markup Language
 XSL      | Extensible Stylesheet Language
 XSLT     | Extensible Stylesheet Language Transformations
