@@ -250,6 +250,15 @@ Distributed hypermedia application protocol | Hypertext Transfer Protocol (HTTP)
 Database query language           | SQL, ISO/IEC 9075 | International Standard Organization | SQL
 Web API architecture | Representational state transfer (REST) | W3C | HTTP
 
+### ISO References
+
+Reference    | Purpose
+-------------|--------------------------
+ISO 639      | Language codes
+ISO 3166     | Country codes
+ISO 4217     | Currency codes
+ISO/IEC 8859 | 8-bit character encodings
+
 ## Internet protocols
 
 A basic understanding of the following communications protocols is
