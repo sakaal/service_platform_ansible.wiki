@@ -388,6 +388,7 @@ Software project management, comprehension and build automation | Maven | ASF | 
 Continuous Integration (CI) | Jenkins CI | Software in the Public Interest, Inc. | Java
 Java API for RESTful Web Services (JAX-RS) implementation | RESTEasy [Docs](http://docs.jboss.org/resteasy/docs/) [Examples](https://github.com/resteasy/Resteasy/tree/master/jaxrs/examples) | Red Hat | JBoss, JAX-RS
 Job scheduling                                | Systemd Calendar Timers, Cron        | |
+File system event monitoring                  | Incron (inotify cron)                | GNU |
 Network security                              | FirewallD                            | | D-Bus
 Backup data encryption                        | OpenSSL                              | |
 Backup data storage, online, on-site          | Hetzner server backup space          | |
@@ -399,8 +400,9 @@ Application Virtual Machine                   | Oracle Java                     
 Software artifact management                  | Sonatype Nexus OSS                   | |
 Continuous Integration (CI)                   | Jenkins CI                           | |
 Relational Database Management System (RDBMS) | PostgreSQL                           | |
+Application server                            | WildFly                              | |
 Release management                            | Apache Maven (coming)                | |
-Application server                            | WildFly (coming)                     | |
+Distributed social networking                 | Diaspora (reference/pilot) | https://diasporafoundation.org/ | Ruby
 
 #### Java Specification Requests
 
