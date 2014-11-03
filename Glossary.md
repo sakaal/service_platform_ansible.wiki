@@ -20,6 +20,7 @@ Acronym  | Definition                                         | URI
 ---------|----------------------------------------------------|---------------------------------
 ANSI     | The American National Standards Institute          | https://www.ansi.org/
 ASF      | The Apache Software Foundation                     | https://www.apache.org/
+DARPA    | Defense Advanced Research Projects Agency          | http://www.darpa.mil/
 fd.o     | freedesktop.org community                          | http://www.freedesktop.org/wiki/
 FSF      | The Free Software Foundation                       | https://www.fsf.org/
 GNOME    | The GNOME Project                                  | https://www.gnome.org/
@@ -49,6 +50,7 @@ ABNF     | Augmented Backus–Naur Form
 ACPI     | Advanced Configuration and Power Interface
 AGPL     | Affero General Public License
 API      | Application Programming Interface
+ARP      | Address Resolution Protocol
 ASCII    | American Standard Code for Information Interchange
 ASL      | Apache Software License
 AV       | Anti-Virus
@@ -92,6 +94,7 @@ HAVEGE   | Hardware Volatile Entropy Gathering and Expansion
 HDD      | Hard Disk Drive
 HTML     | HyperText Markup Language
 HTTP     | Hypertext Transfer Protocol
+ICMP     | Internet Control Message Protocol
 IMF      | Internet Message Format
 IP       | Internet Protocol
 IPv4     | Internet Protocol version 4
@@ -118,7 +121,7 @@ LGPL     | GNU Lesser General Public License
 LUKS     | Linux Unified Key Setup
 LVM      | Logical Volume Management
 LZMA     | Lempel–Ziv–Markov chain algorithm
-MAC      | Media Access Control
+MAC      | Medium Access Control
 MIME     | Multi-Purpose Internet Mail Extensions
 MSA      | Mail Submission Agent
 MTA      | Mail Transfer Agent
@@ -128,6 +131,7 @@ NSEC     | DNSSEC next secure record
 NTP      | Network Time Protocol
 OS       | Operating System
 OSGi     | Java Open Services Gateway initiative
+OSI      | Open Systems Interconnection
 OSS      | Open Source Software
 PAM      | Pluggable Authentication Modules
 PD       | Public Domain
@@ -168,6 +172,7 @@ SysV     | System V
 TAR      | (Tape Archive) GNU file archiving program and file format
 TCP      | Transmission Control Protocol
 TLS      | Transport Layer Security
+TTL      | Time to Live
 TTY      | Teletype (text terminal)
 TXT      | Doman Name System Text record
 UCS      | Universal Character Set

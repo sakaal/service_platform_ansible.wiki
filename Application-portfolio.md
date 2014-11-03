@@ -63,38 +63,48 @@ ISO 3166     | Country codes
 ISO 4217     | Currency codes
 ISO/IEC 8859 | 8-bit character encodings
 
-## Internet protocols
+## The Internet protocol suite
 
 A basic understanding of the following communications protocols is
 necessary for the operation and maintenance of a service instance.
 
-### Link layer
+### Physical layer 1
 
-Purpose                             | Implementation | Affiliation or provider               | Dependencies
-------------------------------------|----------------|---------------------------------------|--------------
-Media Access Control (MAC)          | NIC, libvirt |  IEEE 802 |
+Purpose                           | Implementation | Affiliation
+----------------------------------|----------------|------------
+Physical Local Area Network (LAN) | Ethernet       | [IEEE 802.3](http://standards.ieee.org/about/get/802/802.3.html)
 
-### Internet layer
+### Data link layer 2
 
-Purpose                             | Implementation | Affiliation or provider               | Dependencies
-------------------------------------|----------------|---------------------------------------|--------------
-Internet Protocol (IP)              | | |
+Purpose                           | Implementation          | Affiliation | Dependencies
+----------------------------------|-------------------------|-------------|------------------
+Media Access Control (MAC)        | Ethernet NIC, libvirt   | [IEEE 802.3](http://standards.ieee.org/about/get/802/802.3.html) | Ethernet
+Logical Link Control (LLC)        | Ethernet NIC            | [IEEE 802.2](http://standards.ieee.org/about/get/802/802.2.html) | MAC
+Address Resolution Protocol (ARP) | Linux ARP kernel module | IEEE        | Ethernet, MAC, IP
 
-### Transport layer
+### Internet layer 3
 
-Purpose                             | Implementation | Affiliation or provider               | Dependencies
-------------------------------------|----------------|---------------------------------------|--------------
-Transmission Control Protocol (TCP) | | |
-Transport Layer Security (TLS)      | OpenSSL        | The OpenSSL Project                   | X.509
+Purpose                                  | Affiliation | Dependencies
+-----------------------------------------|-------------|--------------
+Internet Protocol (IP)                   | DARPA, IEEE | ICMP, TCP, UDP
+Internet Control Message Protocol (ICMP) | DARPA       | IP
+
+### Transport layer 4
+
+Purpose                             | Implementation | Affiliation         | Dependencies
+------------------------------------|----------------|---------------------|-------------
+User Datagram Protocol (UDP)        |                | IETF                | IP
+Transmission Control Protocol (TCP) |                | IETF                | IP
 
 ### Application layer
 
-Purpose                                         | Implementation | Affiliation or provider        | Dependencies
-------------------------------------------------|----------------|--------------------------------|--------------
+Purpose                                         | Implementation     | Affiliation or provider | Dependencies
+------------------------------------------------|--------------------|-------------------------|--------------
+Transport Layer Security (TLS)                  | OpenSSL            | The OpenSSL Project | X.509
 Domain Name System (DNS)                        | DynECT Managed DNS | Dyn |
 Domain Name System Security Extensions (DNSSEC) | DynECT Managed DNS | Dyn |
-Dynamic Host Configuration Protocol (DHCP)      | Dnsmasq (libvirt) | Red Hat |
-Secure Shell (SSH)                              | OpenSSH | The OpenBSD Foundation | [Specs](http://www.openssh.com/specs.html)
+Dynamic Host Configuration Protocol (DHCP)      | Dnsmasq (libvirt)  | Red Hat |
+Secure Shell (SSH)                              | OpenSSH            | The OpenBSD Foundation | [Specs](http://www.openssh.com/specs.html)
 
 #### Internet Mail
 
@@ -110,6 +120,15 @@ Unsolicited mail filtering                   | Apache SpamAssassin              
 Email client for administrative and test use | Alpine                               | University of Washington    |
 
 ### IETF References
+
+Reference | Title
+----------|------
+[RFC 826](http://tools.ietf.org/html/rfc826)   | An Ethernet Address Resolution Protocol
+[RFC 791](http://tools.ietf.org/html/rfc791)   | Internet Protocol
+[RFC 792](http://tools.ietf.org/html/rfc792)   | Internet Control Message Protocol
+[RFC 768](http://tools.ietf.org/html/rfc768)   | User Datagram Protocol
+[RFC 793](http://tools.ietf.org/html/rfc793)   | Transmission Control Protocol
+[RFC 5246](http://tools.ietf.org/html/rfc5246) | The Transport Layer Security (TLS) Protocol Version 1.2
 
 #### Domain Name System (DNS)
 
