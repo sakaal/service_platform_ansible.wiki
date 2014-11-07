@@ -57,6 +57,7 @@ AV       | Anti-Virus
 Base64   | A binary-to-text encoding scheme
 BIND     | Berkeley Internet Name Domain
 BNF      | Backus-Naur Form
+BOM      | Bill of Materials (Apache Maven)
 BSD      | Berkeley Software Distribution
 BWT      | Burrows–Wheeler transform, a block-sorting data compression algorithm
 bzip2    | A data compression program and file format with BWT and Huffman coding
@@ -129,6 +130,7 @@ NIC      | Network Interface Controller
 *NIX     | UNIX-like operating systems
 NSEC     | DNSSEC next secure record
 NTP      | Network Time Protocol
+POM      | Project Object Model (Apache Maven)
 OS       | Operating System
 OSGi     | Java Open Services Gateway initiative
 OSI      | Open Systems Interconnection
