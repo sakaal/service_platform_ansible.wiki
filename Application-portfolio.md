@@ -170,6 +170,26 @@ Reference                                      | Title (and abbreviations)      
 [RFC 6409](http://tools.ietf.org/html/rfc6409) | Message Submission for Mail                            |
 [RFC 7208](http://tools.ietf.org/html/rfc7208) | Sender Policy Framework (SPF)                          |
 
+#### Lightweight Directory Access Protocol (LDAP)
+
+Reference | Title
+----------|-------
+[RFC 4510](http://tools.ietf.org/html/rfc4510) | LDAP: Technical Specification Road Map
+[RFC 4511](http://tools.ietf.org/html/rfc4511) | LDAP: The Protocol
+[RFC 4512](http://tools.ietf.org/html/rfc4512) | LDAP: Directory Information Models
+[RFC 4513](http://tools.ietf.org/html/rfc4513) | LDAP: Authentication Methods and Security Mechanisms
+[RFC 4514](http://tools.ietf.org/html/rfc4514) | LDAP: String Representation of Distinguished Names
+[RFC 4515](http://tools.ietf.org/html/rfc4515) | LDAP: String Representation of Search Filters
+[RFC 4516](http://tools.ietf.org/html/rfc4516) | LDAP: Uniform Resource Locator
+[RFC 4517](http://tools.ietf.org/html/rfc4517) | LDAP: Syntaxes and Matching Rules
+[RFC 4518](http://tools.ietf.org/html/rfc4518) | LDAP: Internationalized String Preparation
+[RFC 4519](http://tools.ietf.org/html/rfc4519) | LDAP: Schema for User Applications
+
+Reference | Title
+----------|-------
+[RFC 2830](http://tools.ietf.org/html/rfc2830) | LDAPv3: Extension for Transport Layer Security (TLS)
+[RFC 2849](http://tools.ietf.org/html/rfc2849) | The LDAP Data Interchange Format (LDIF) - Technical Specification
+
 ## Applications and components
 
 An operational knowledge of the following technologies is
@@ -218,13 +238,14 @@ Backup data storage, online, on-site          | Hetzner server backup space     
 Backup data storage, offline, off-site        | Private (service administrators)     | |
 Digital certificates                          | ITU-T Recommendation X.509           | |
 Certificate Authority (CA)                    | Any                                  | |
-Web server                                    | Apache HTTP Server                   | |
+Web server                                    | Apache HTTP Server                   | ASF |
+Directory service  | OpenLDAP | [The OpenLDAP Foundation](http://www.openldap.org/) | LDAP, X.500, LDIF, TLS
 Application Virtual Machine                   | Oracle Java                          | |
 Software artifact management                  | Sonatype Nexus OSS                   | |
 Continuous Integration (CI)                   | Jenkins CI                           | |
 Relational Database Management System (RDBMS) | PostgreSQL                           | |
 Application server                            | WildFly                              | |
-Release management                            | Apache Maven (coming)                | |
+Release management                            | Apache Maven (coming)                | ASF | Java, XML
 Distributed social networking                 | Diaspora (reference/pilot) | https://diasporafoundation.org/ | Ruby
 
 #### Java Specification Requests
