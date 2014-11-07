@@ -19,7 +19,7 @@ Hosting | [Hetzner Online](https://www.hetzner.de/en/) | Nuremberg, Germany (49.
 Hosting | [Amazon Web Services](http://aws.amazon.com/) | Diversified | https://console.aws.amazon.com/ | Amazon account, GA
 Weather data | Finnish Meteorological Institute (FMI) | Helsinki, Finland (60.1756, 24.9342) | http://en.ilmatieteenlaitos.fi/open-data-manual | FMI API key
 Markup validation | W3C (MIT) | Cambridge, Massachusetts, United States (42.3646, -71.1028) | http://validator.w3.org/ | N/A
-Backup data storage, online, on-site | [Hetzner Backup Space](Hetzner Backup Space) | Nuremberg, Germany (49.4478, 11.0683) | http://wiki.hetzner.de/index.php/Backup/en | Hetzner backup account
+Backup data storage, online, on-site | [Hetzner Online](https://www.hetzner.de/en/) | Nuremberg, Germany (49.4478, 11.0683) | http://wiki.hetzner.de/index.php/Backup/en | Hetzner backup account
 Backup data storage, online, off-site | Amazon S3 | Diversified | https://console.aws.amazon.com/ | Amazon account, GA
 Backup data storage, offline, off-site | Private | Service administrators | Removable media | Personal
 Online payment processing | Stripe | San Jose, California, United States (37.3394, -121.895) | (Test) https://manage.stripe.com/test/dashboard | Stripe account
