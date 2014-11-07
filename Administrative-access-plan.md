@@ -38,8 +38,8 @@ must appear in the GPG key user ID string.
 
 Administrative access is defined per service or per application.
 
-* Service catalog (coming)
-* Application portfolio (coming)
+* [Service catalog](Service catalog)
+* [Application portfolio](Application portfolio)
 
 Service administrators ensure that all the required access credentials
 are up to date and securely in place.

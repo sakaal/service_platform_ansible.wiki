@@ -274,7 +274,8 @@ would be an unacceptable security risk.
 
 # Data storage locations #
 
-Archive data storage providers are documented in the service catalog.
+Archive data storage providers are documented in the
+[service catalog](Service catalog).
 
 Physically secure storage is not required. All archived data is encrypted.
 
@@ -365,7 +366,7 @@ Disaster recovery procedure is the same as the **service deployment process**
 
 ### Backup infrastructure locations ###
 
-Hosting providers are documented in the service catalog.
+Hosting providers are documented in the [service catalog](Service catalog).
 
 * Alternative availability zone
 * Alternative hosting provider

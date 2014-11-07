@@ -3,7 +3,7 @@ to manage throughout their life cycle as a part of the service platform
 
 See also:
 
-* Service catalog (coming)
+* [Service catalog](Service catalog)
 * [Glossary](Glossary)
 
 ## Objectives
