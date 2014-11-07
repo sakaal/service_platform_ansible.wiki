@@ -33,6 +33,7 @@ IS       | The Internet Society                               | https://www.inte
 ISO      | The International Organization for Standardization | https://www.iso.org/
 ITU      | International Telecommunication Union              | https://www.itu.int
 ITU-T    | ITU Telecommunication Standardization Sector       | https://www.itu.int/ITU-T/
+MIT      | Massachusetts Institute of Technology              | http://web.mit.edu/
 NIST     | National Institute of Standards and Technology     | https://www.nist.gov/
 OG       | The Open Group                                     | https://www.opengroup.org/
 RIPE NCC | Réseaux IP Européens Network Coordination Centre   | https://www.ripe.net/
