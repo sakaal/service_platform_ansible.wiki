@@ -190,6 +190,12 @@ Reference | Title
 [RFC 2830](http://tools.ietf.org/html/rfc2830) | LDAPv3: Extension for Transport Layer Security (TLS)
 [RFC 2849](http://tools.ietf.org/html/rfc2849) | The LDAP Data Interchange Format (LDIF) - Technical Specification
 
+Reference | Title
+----------|-------
+[RFC 2307](https://tools.ietf.org/html/rfc2307) | An Approach for Using LDAP as a Network Information Service
+[RFC 2798](https://tools.ietf.org/html/rfc2798) | Definition of the inetOrgPerson LDAP Object Class
+[RFC 4524](https://tools.ietf.org/html/rfc4524) | COSINE LDAP/X.500 Schema
+
 ## Applications and components
 
 An operational knowledge of the following technologies is
