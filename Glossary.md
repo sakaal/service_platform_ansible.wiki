@@ -36,6 +36,7 @@ ITU-T    | ITU Telecommunication Standardization Sector       | https://www.itu.
 MIT      | Massachusetts Institute of Technology              | http://web.mit.edu/
 NIST     | National Institute of Standards and Technology     | https://www.nist.gov/
 OG       | The Open Group                                     | https://www.opengroup.org/
+OWASP    | The Open Web Application Security Project          | https://www.owasp.org/
 RIPE NCC | Réseaux IP Européens Network Coordination Centre   | https://www.ripe.net/
 SFC      | Software Freedom Conservancy                       | https://sfconservancy.org/
 W3C      | The World Wide Web Consortium                      | https://www.w3.org/
