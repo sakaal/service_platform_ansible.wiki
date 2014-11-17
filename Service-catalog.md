@@ -8,7 +8,7 @@ Service | Provider | Geographic location | Management access | Management identi
 Multifactor authentication | Google Authenticator (GA) | Service administrators | The Google Authenticator app on mobile device | Google account
 Administrative email | Gmail | Diversified | https://accounts.google.com/Login | Google account
 Domain name registry | .IO Network Information Centre, Internet Computer Bureau PLC (ICB) | UK, Europe (51.5, -0.13) | http://www.nic.io/ | NIC.IO account
-Domain name registry | NameSilo | Diversified | http://www.namesilo.com/ | NameSilo account, GA
+Domain name registry | [NameSilo](https://www.namesilo.com) | Diversified | https://www.namesilo.com/account_domains.php | NameSilo account, GA
 Domain name registry | [Dyn](http://dyn.com/) | Diversified | https://account.dyn.com/dns/domain-registration/ | Dyn account
 Managed Domain Name System (DNS) | [Dyn](http://dyn.com/) | | https://account.dyn.com/entrance/ https://manage.dynect.net/ | Dyn account
 X.509 Certificate Authority (CA) | [StartCom](http://www.startcom.org/) | Holon, Tel Aviv, Israel (32.0114, 34.7722) | http://www.startssl.com/ | StartSSL client certificate
