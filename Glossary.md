@@ -50,7 +50,7 @@ Acronym  | Definition
 7z       | An archive file format with LZMA compression
 ABNF     | Augmented Backus–Naur Form
 ACPI     | Advanced Configuration and Power Interface
-AGPL     | Affero General Public License
+AGPL     | GNU Affero General Public License
 API      | Application Programming Interface
 ARP      | Address Resolution Protocol
 ASCII    | American Standard Code for Information Interchange

@@ -1,3 +1,5 @@
+See the [service strategy](https://github.com/sakaal/service_strategy) module.
+
 ## Service Platform Wiki#
 
 See the wiki contents on the **Pages** menu.
