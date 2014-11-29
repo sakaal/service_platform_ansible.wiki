@@ -127,19 +127,5 @@ personally guarantee to be secure.
 
 Keys to secure backup media are kept in the document safe.
 
-## Disposal of digital media ##
-
-Try to dispose of old storage devices while they are still functional.
-This allows shredding the entire contents of the device before it's passed
-on to a disposal service.
-
-If you have followed the instructions and used only encrypted file systems,
-after having shred the data, you may sell the still functioning drive
-or dispose it.
-
-Non-functioning drives and all flash memory devices must be properly disposed
-of, if they may have contained confidential, sensitive or personal data.
-
-See:
-
-* http://serverfault.com/questions/3854/how-do-i-destroy-a-hard-disk
+See the [document safekeeping](Document safe) instructions
+for details on how to dispose of digital media.
