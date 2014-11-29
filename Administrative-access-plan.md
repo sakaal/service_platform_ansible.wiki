@@ -123,7 +123,8 @@ and/or in a physical safe.
 
 Passphrases of secret keys must be kept separately from the keys that they
 are protecting; for example, if a private key is on the secure offline host,
-then the passphrase may be kept on paper in a separate document safe.
+then the passphrase may be kept on paper in a separate
+[document safe](Document safe).
 
 * Bastion configuration signing GPG private keys and their passphrases
   (unlimited access to a service instance)
