@@ -26,8 +26,8 @@ in the following documents:
 
 1. A computer with a removable media drive (also a keyboard and a display);
    for example, a personal notebook computer
-1. An [ACS](https://github.com/sakaal/admin_client) with a compatible removable
-   media drive
+1. An [ACS](https://github.com/sakaal/admin_client_ansible) with a compatible
+   removable media drive
 1. One or more compatible removable memory devices;
    for example, a Micro SD chip or a USB drive
 1. One or more conventional hard drives and means of connecting them;

@@ -279,7 +279,7 @@ your local working copies of all the CMDB repositories.
 1. The following command line finds references to every word mentioned
    in any text file (except hidden files) in any of the CMDB directories:
 
-        find admin_client bastion_ansible\
+        find admin_client_ansible bastion_ansible\
          service_infra_ansible service_platform_ansible\
          -not -path "*/.*" -type f -exec grep -ZIl . '{}' \;\
          | xargs -0 cat | sed "s/[^[:alnum:]_-]\+/\n/g"\

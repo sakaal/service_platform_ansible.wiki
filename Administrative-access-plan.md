@@ -71,7 +71,7 @@ Most keys are managed on a small LUKS / AES-256 encrypted file system image
 (`sensitive_data.img`) protected with strong random passphrases.
 The encrypted volume is backed up in geographically diverse locations
 and offline on removable media. It can be quickly deployed on an
-[ACS](https://github.com/sakaal/admin_client), where it is temporarily
+[ACS](https://github.com/sakaal/admin_client_ansible), where it is temporarily
 opened and loop mounted, to serve as the sensitive data source
 during secret credentials deployment.﻿
 
@@ -82,7 +82,7 @@ or shared copies of the sensitive data volume.
   At least one slot must be reserved to allow administrators change
   their passphrase.
 * The sensitive data volume
-  [initialization script](https://github.com/sakaal/admin_client/blob/master/roles/sensitive_data/templates/init_sensitive_data.j2)
+  [initialization script](https://github.com/sakaal/admin_client_ansible/blob/master/roles/sensitive_data/templates/init_sensitive_data.j2)
   is managed under the ACS CMDB.
 
 #### Sensitive data file system hierarchy ####
