@@ -85,9 +85,7 @@ Further protection against large-scale disasters (such as meteorological,
 geological, or hydrological disasters, wildfires, impact events, avalanches,
 epidemics, explosion accidents, war or civil unrest) can be cost-effectively
 achieved via geographically diversified redundancy that may involve
-cooperation between people from different countries. 
-
-*Don't let the Library of Alexandria burn a second time.*
+cooperation between people from different countries.
 
 ### Recommendations
 
