@@ -95,9 +95,9 @@ also as portable document safes.
 Recommended paper and ink for keeping long-term records:
 
 * Smooth surface, water-resistant, acid-free pure cotton rag paper
-  conforming to ISO 9706 (or ISO 11108)
+  conforming to ISO&nbsp;9706 (or ISO&nbsp;11108)
 * Waterproof (and washing-machine-proof) archival-quality document ink;
-  for example, a roller ball pen conforming to DIN ISO 14145-2
+  for example, a roller ball pen conforming to DIN&nbsp;ISO&nbsp;14145-2
 
 Stacked notes made on paper with a smooth surface are easier to browse.
 
@@ -137,8 +137,8 @@ by which valuable techniques and ideas were preserved and passed on.
 Practicing forms allow us to engage in a challenge with a systematic approach,
 rather than as individuals in a disorderly manner.
 
-* Kata and the Transmission of Knowledge: In Traditional Martial Arts,
-  Michael Rosenbaum, 2004
+* Kata and the Transmission of Knowledge: In&nbsp;Traditional Martial&nbsp;Arts,
+  Michael&nbsp;Rosenbaum, 2004
 
 However, in science (basic or applied) we must maintain an open mind and
 not take the current form as in any way binding, nor as an end in itself.
