@@ -17,8 +17,8 @@ and to the related automation scripts.
 
 ### Legend
 
-**Code**|**Description**
---|--
+Code|Description
+----|-----------
  |Unspecified
 N|Manual. Not to be automated.
 M|Manual
@@ -38,7 +38,7 @@ P|Every service administrator must prepare a [secure offline host](Secure offlin
 P|Every service administrator must prepare an [administrative client system](https://github.com/sakaal/admin_client_ansible).
 M|Have the service administrators provide strong authentication credentials and sign their commitment to the people who subscribe to the managed service. Signed records of the administrative credentials must be loaded to the service before it can reach initial operational capability.
 M|Plan [backup strategy](Data backup plan) first. Disaster recovery begins with the backups.
-M|Choose the backup storage providers and record them in the [service catalog](Service catalog).
+M|Choose the backup storage providers and record them in the [service&nbsp;catalog](Service catalog).
 M|Produce the backup access credentials and keep them secure.
 M|Choose the service instance configuration source repository (git) and configuration management (Ansible) nodes.
 M|Prepare the service hosting plan and configuration information (answers to this list).
@@ -48,6 +48,8 @@ M|Choose and acquire the [domains](Domains) and plan their subdomains.
 
 ## Deployment steps
 
+Status|Task
+------|----
 M|Register a domain name for the service instance (or reserve a subdomain under an existing domain name). You may use another domain name for configuration management access or set it up under the same domain.
 M|Choose a certificate authority and obtain cryptographic certificates for the service instance. You may need separate certificates for configuration management access.
 P|Prepare hosting provider networking and infrastructure (private networks, CIDR blocks, etc.).
@@ -77,6 +79,8 @@ P|Set up offline TRNG secrets (OTP lists) generation devices, secure printing se
 
 ## Testing steps
 
+Status|Task
+------|----
  |Run smoke tests.
  |Configure payment providers integration.
  |Run backup and disaster recovery test procedure.
@@ -86,5 +90,7 @@ P|Set up offline TRNG secrets (OTP lists) generation devices, secure printing se
 
 ## Go live steps
 
+Status|Task
+------|----
  |Connect with service peers.
  |Advertise to invite people to choose your service instance as one of their providers.﻿
