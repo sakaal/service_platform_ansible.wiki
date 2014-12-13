@@ -28,7 +28,7 @@
 ### Objectives ###
 
 1. A service instance must be operable and maintainable
-   by a small team of amateur system administrators or
+   by a small team of amateur system administrators or
    by a single person having an adequate set of competencies.
 1. The recovery time objective (RTO) is about one week.
 1. The recovery point objective (RPO) is about two or three days.
@@ -67,9 +67,11 @@ configuration data under an external revision control service.
 
 Purpose | CMDB | URL
 ---|---|---
+Administrative client system | admin_client_ansible | https://github.com/sakaal/admin_client_ansible
 Service infrastructure | service_infra_ansible | https://github.com/sakaal/service_infra_ansible
 Administrative access auto-configuration | bastion_ansible | https://github.com/sakaal/bastion_ansible
 Service platform | service_platform_ansible | https://github.com/sakaal/service_platform_ansible
+Continuous delivery | continuous_delivery_ansible | https://github.com/sakaal/continuous_delivery_ansible
 
 #### Private configuration data (specific to a service instance) ####
 
@@ -358,8 +360,9 @@ when preparing or restoring the archives.
 # Disaster recovery #
 
 The service has been designed from ground up to be recoverable.
-Disaster recovery procedure is the same as the **service deployment process**
-(coming) with the latest verified data from the archives.
+Disaster recovery procedure is the same as the
+[service&nbsp;deployment&nbsp;process](Service deployment)
+with the latest verified data from the archives.
 
 1. Reinstantiate configuration data from the CMDBs.
 1. Restore application data from the archives.
