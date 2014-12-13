@@ -130,6 +130,12 @@ Reference | Title
 [RFC 793](http://tools.ietf.org/html/rfc793)   | Transmission Control Protocol
 [RFC 5246](http://tools.ietf.org/html/rfc5246) | The Transport Layer Security (TLS) Protocol Version 1.2
 
+#### Cryptography
+
+Reference | Title
+----------|------
+[RFC 2898](http://tools.ietf.org/html/rfc2898) | PKCS #5: Password-Based Cryptography Specification Version 2.0 (PBKDF2)
+
 #### Domain Name System (DNS)
 
 Reference | Title
@@ -169,6 +175,10 @@ Reference                                      | Title (and abbreviations)      
 [RFC 6376](http://tools.ietf.org/html/rfc6376) | DomainKeys Identified Mail (DKIM)                      | IMF
 [RFC 6409](http://tools.ietf.org/html/rfc6409) | Message Submission for Mail                            |
 [RFC 7208](http://tools.ietf.org/html/rfc7208) | Sender Policy Framework (SPF)                          |
+[RFC 3369](http://tools.ietf.org/html/rfc3369) | Cryptographic Message Syntax (CMS)                     |
+[RFC 3370](http://tools.ietf.org/html/rfc3370) | Cryptographic Message Syntax (CMS) Algorithms          |
+[RFC 3850](http://tools.ietf.org/html/rfc3850) | S/MIME Version 3.1 Certificate Handling                |
+[RFC 3851](http://tools.ietf.org/html/rfc3851) | S/MIME Version 3.1 Message Specification               |
 
 #### Lightweight Directory Access Protocol (LDAP)
 
