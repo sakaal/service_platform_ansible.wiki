@@ -25,9 +25,9 @@ M|Manual
 A|Fully automated
 P|Partially automated
 
-# Process steps
+## Process steps
 
-## Preparatory steps
+### Preparatory steps
 
 Status|Task
 ------|----
@@ -46,7 +46,7 @@ M|Choose a hosting provider.
 M|Choose a domain name registrar and managed DNS provider with DNSSEC support.
 M|Choose and acquire the [domains](Domains) and plan their subdomains.
 
-## Deployment steps
+### Deployment steps
 
 Status|Task
 ------|----
@@ -77,7 +77,7 @@ A|Deploy the web applications.
  |Start the web services.
 P|Set up offline TRNG secrets (OTP lists) generation devices, secure printing services and stationery.
 
-## Testing steps
+### Testing steps
 
 Status|Task
 ------|----
@@ -88,7 +88,7 @@ Status|Task
  |Perform security audit.
  |Run the acceptance test suite.
 
-## Go live steps
+### Go live steps
 
 Status|Task
 ------|----
