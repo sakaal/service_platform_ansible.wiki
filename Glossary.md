@@ -71,6 +71,7 @@ CIDR     | Classless Inter-Domain Routing
 CLI      | Command-Line Interface
 CMDB     | Configuration Management Database
 CMS      | Configuration Management System
+CMS      | Cryptographic Message Syntax
 CSS      | Cascading Style Sheets
 DBMS     | Database Management System
 D-Bus    | A message bus system for interprocess communication
@@ -98,6 +99,7 @@ HDD      | Hard Disk Drive
 HTML     | HyperText Markup Language
 HTTP     | Hypertext Transfer Protocol
 ICMP     | Internet Control Message Protocol
+IMAP     | Internet Message Access Protocol
 IMF      | Internet Message Format
 IP       | Internet Protocol
 IPv4     | Internet Protocol version 4
@@ -128,6 +130,7 @@ MAC      | Medium Access Control
 MIME     | Multi-Purpose Internet Mail Extensions
 MSA      | Mail Submission Agent
 MTA      | Mail Transfer Agent
+MUA      | Mail User Agent
 NIC      | Network Interface Controller
 *NIX     | UNIX-like operating systems
 NSEC     | DNSSEC next secure record
@@ -137,16 +140,24 @@ OS       | Operating System
 OSGi     | Java Open Services Gateway initiative
 OSI      | Open Systems Interconnection
 OSS      | Open Source Software
+OTP      | One-Time Pad
 PAM      | Pluggable Authentication Modules
+PBKDF2   | Password-Based Key Derivation Function Version 2
 PD       | Public Domain
 PEM      | Privacy Enhanced Mail Base64-encoded container format
+PGP      | Pretty Good Privacy
 PGSQL    | PostgreSQL
-PSQL     | PostgreSQL interactive terminal 
+PITR     | Point-In-Time Recovery
+PSQL     | PostgreSQL interactive terminal
+PKCS     | Public Key Cryptography Standards
 PKI      | Public Key Infrastructure
 PMI      | Privilege Management Infrastructure
 PNG      | Portable Network Graphics
 POJO     | Plain Old Java Object
+POP      | Post Office Protocol
+POP3     | Post Office Protocol version 3
 POSIX    | Portable Operating System Interface
+RCO      | Recovery Consistency Objective
 RDBMS    | Relational Database Management System
 REST     | Representational State Transfer
 RFC      | Request for Comments
@@ -154,8 +165,10 @@ RGB      | RGB color model (Red, Green, Blue)
 RHEL     | Red Hat Enterprise Linux
 RIR      | Regional Internet Registry
 RPM      | Red Hat Package Manager
+RPO      | Recovery Point Objective
 RRSIG    | DNSSEC record set signature
 RSA      | Rivest–Shamir–Adleman algorithm
+RTO      | Recovery Time Objective
 SCM      | Source Code Management
 SCTP     | Stream Control Transmission Protocol
 SD       | Secure Digital memory card
@@ -164,6 +177,7 @@ SFTP     | Secure File Transfer Protocol
 SGML     | Standard Generalized Markup Language
 SHA      | Secure Hash Algorithm
 SKMS     | Service Knowledge Management System
+S/MIME   | Secure/Multipurpose Internet Mail Extensions
 SMTP     | Simple Mail Transfer Protocol
 SQL      | Structured Query Language
 SPF      | Sender Policy Framework
