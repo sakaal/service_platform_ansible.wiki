@@ -84,6 +84,7 @@ DS       | DNSSEC Delegation Signer record
 DSA      | Digital Signature Algorithm
 DTP      | Distributed Transaction Processing
 EAR      | Java Enterprise Archive
+EDNS     | Extension Mechanisms for Domain Name System
 EJB      | Enterprise JavaBeans
 FTP      | File Transfer Protocol
 GNOME    | (GNU Network Object Model Environment) A desktop environment
