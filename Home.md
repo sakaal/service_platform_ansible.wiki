@@ -10,6 +10,7 @@ See the wiki contents on the **Pages** menu.
 #### Ansible playbooks
 
 * [Administrative Client System CMDB](https://github.com/sakaal/admin_client_ansible)
+* [Service Commons CMDB](https://github.com/sakaal/service_commons_ansible)
 * [Service Infrastructure CMDB](https://github.com/sakaal/service_infra_ansible)
 * [Service Platform CMDB](https://github.com/sakaal/service_platform_ansible)
 * [Continuous Delivery CMDB](https://github.com/sakaal/continuous_delivery_ansible)

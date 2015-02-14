@@ -68,6 +68,7 @@ configuration data under an external revision control service.
 Purpose | CMDB | URL
 ---|---|---
 Administrative client system | admin_client_ansible | https://github.com/sakaal/admin_client_ansible
+Service commons | service_commons_ansible | https://github.com/sakaal/service_commons_ansible
 Service infrastructure | service_infra_ansible | https://github.com/sakaal/service_infra_ansible
 Administrative access auto-configuration | bastion_ansible | https://github.com/sakaal/bastion_ansible
 Service platform | service_platform_ansible | https://github.com/sakaal/service_platform_ansible

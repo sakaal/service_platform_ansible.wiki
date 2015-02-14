@@ -227,6 +227,7 @@ Operating system kernel              | [Linux](https://www.kernel.org/) | The Li
 Data transfer                        | cURL           | Haxx, Daniel Stenberg, Mozilla         |
 Distribution package management      | RPM Package Manager (RPM) | Red Hat                     | Bash, cURL
 Distribution package management      | Yellowdog Updater, Modified (yum) | Seth Vidal          | Python, RPM, Bash
+Automated updates                    | yum-cron       |                                        | yum
 Operating System (OS)                | CentOS         | The CentOS Project (Red Hat)           | Linux, yum
 Hardware virtualization (hypervisor) | Linux Kernel-based Virtual Machine (KVM), libvirt | Red Hat | Linux
 Virtualization management            | libvirt        | Red Hat                                | Linux
@@ -291,7 +292,7 @@ your local working copies of all the CMDB repositories.
    in any text file (except hidden files) in any of the CMDB directories:
 
         find admin_client_ansible bastion_ansible\
-         service_infra_ansible service_platform_ansible\
+         service_commons_ansible service_infra_ansible service_platform_ansible\
          -not -path "*/.*" -type f -exec grep -ZIl . '{}' \;\
          | xargs -0 cat | sed "s/[^[:alnum:]_-]\+/\n/g"\
          | xargs -n1 | sed -e 's/[^[:space:]_-]\{24,\}//'\
