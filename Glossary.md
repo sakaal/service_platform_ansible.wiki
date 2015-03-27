@@ -73,6 +73,7 @@ CMDB     | Configuration Management Database
 CMS      | Configuration Management System
 CMS      | Cryptographic Message Syntax
 CSS      | Cascading Style Sheets
+DANE     | DNS-based Authentication of Named Entities
 DBMS     | Database Management System
 D-Bus    | A message bus system for interprocess communication
 DKIM     | Domain Keys Identified Mail
@@ -136,7 +137,7 @@ NIC      | Network Interface Controller
 *NIX     | UNIX-like operating systems
 NSEC     | DNSSEC next secure record
 NTP      | Network Time Protocol
-POM      | Project Object Model (Apache Maven)
+OAuth    | An open standard for authorization
 OS       | Operating System
 OSGi     | Java Open Services Gateway initiative
 OSI      | Open Systems Interconnection
@@ -149,12 +150,15 @@ PEM      | Privacy Enhanced Mail Base64-encoded container format
 PGP      | Pretty Good Privacy
 PGSQL    | PostgreSQL
 PITR     | Point-In-Time Recovery
+PKIX-EE  | Public-Key Infrastructure X.509 End-Entity
+PKIX-TA  | Public-Key Infrastructure X.509 Trust Anchor
 PSQL     | PostgreSQL interactive terminal
 PKCS     | Public Key Cryptography Standards
 PKI      | Public Key Infrastructure
 PMI      | Privilege Management Infrastructure
 PNG      | Portable Network Graphics
 POJO     | Plain Old Java Object
+POM      | Project Object Model (Apache Maven)
 POP      | Post Office Protocol
 POP3     | Post Office Protocol version 3
 POSIX    | Portable Operating System Interface
@@ -167,7 +171,9 @@ RHEL     | Red Hat Enterprise Linux
 RIR      | Regional Internet Registry
 RPM      | Red Hat Package Manager
 RPO      | Recovery Point Objective
+RR       | DNS Resource Record
 RRSIG    | DNSSEC record set signature
+RRtype   | DNS Resource Record type
 RSA      | Rivest–Shamir–Adleman algorithm
 RTO      | Recovery Time Objective
 SCM      | Source Code Management
@@ -191,6 +197,7 @@ SysV     | System V
 TAR      | (Tape Archive) GNU file archiving program and file format
 TCP      | Transmission Control Protocol
 TLS      | Transport Layer Security
+TLSA     | Name of the DANE TLSA resource record type
 TTL      | Time to Live
 TTY      | Teletype (text terminal)
 TXT      | Doman Name System Text record

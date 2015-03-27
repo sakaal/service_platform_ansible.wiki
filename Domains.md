@@ -9,6 +9,7 @@ These are suggested subdomain names, which are not necessarily yet in use.
 Subdomain(*)| Purpose
 ------------|------------------------------------
             | Proxy, mail transfer and submission
+`auth`      | Authentication
 `beta`      | Beta testing
 `blog`      | Web journal publishing
 `download`  | File server

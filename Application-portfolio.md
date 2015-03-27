@@ -162,6 +162,7 @@ Reference | Title
 [RFC 6014](https://tools.ietf.org/html/rfc6014) | Cryptographic Algorithm Identifier Allocation for DNSSEC
 [RFC 5155](https://tools.ietf.org/html/rfc5155) | DNS Security (DNSSEC) Hashed Authenticated Denial of Existence
 [RFC 5702](https://tools.ietf.org/html/rfc5702) | Use of SHA-2 Algorithms with RSA in DNSKEY and RRSIG Resource Records for DNSSEC
+[RFC 6698](https://tools.ietf.org/html/rfc6698) | The DNS-Based Authentication of Named Entities (DANE) Transport Layer Security (TLS) Protocol: TLSA
 [RFC 6840](https://tools.ietf.org/html/rfc6840) | Clarifications and Implementation Notes for DNS Security (DNSSEC)
 [RFC 6891](https://tools.ietf.org/html/rfc6891) | Extension Mechanisms for DNS (EDNS(0))
 [RFC 6944](https://tools.ietf.org/html/rfc6944) | Applicability Statement: DNS Security (DNSSEC) DNSKEY Algorithm Implementation Status
