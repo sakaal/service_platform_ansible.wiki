@@ -53,6 +53,7 @@ HyperText Markup Language (HTML)    | [HTML5](http://www.w3.org/TR/html5/), [HTM
 Distributed hypermedia application protocol | Hypertext Transfer Protocol (HTTP), RFCs&nbsp;[7230](http://tools.ietf.org/html/rfc7230), [7231](http://tools.ietf.org/html/rfc7231), [7232](http://tools.ietf.org/html/rfc7232), [7233](http://tools.ietf.org/html/rfc7233), [7234](http://tools.ietf.org/html/rfc7234), and [7235](http://tools.ietf.org/html/rfc7235) | W3C | TCP, HTML, URI
 Database query language           | SQL, ISO/IEC 9075 | International Standard Organization | SQL
 Web API architecture | Representational state transfer (REST) | W3C | HTTP
+Advanced Encryption Standard (AES) | FIPS PUB 197, ISO/IEC 18033-3 | NIST (CRYPTREC, NESSIE, NSA) | Rijndael
 
 ### ISO References
 
@@ -123,18 +124,23 @@ Email client for administrative and test use | Alpine                           
 
 Reference | Title
 ----------|------
-[RFC 826](http://tools.ietf.org/html/rfc826)   | An Ethernet Address Resolution Protocol
-[RFC 791](http://tools.ietf.org/html/rfc791)   | Internet Protocol
-[RFC 792](http://tools.ietf.org/html/rfc792)   | Internet Control Message Protocol
-[RFC 768](http://tools.ietf.org/html/rfc768)   | User Datagram Protocol
-[RFC 793](http://tools.ietf.org/html/rfc793)   | Transmission Control Protocol
-[RFC 5246](http://tools.ietf.org/html/rfc5246) | The Transport Layer Security (TLS) Protocol Version 1.2
+[RFC 826](https://tools.ietf.org/html/rfc826)   | An Ethernet Address Resolution Protocol
+[RFC 791](https://tools.ietf.org/html/rfc791)   | Internet Protocol
+[RFC 792](https://tools.ietf.org/html/rfc792)   | Internet Control Message Protocol
+[RFC 768](https://tools.ietf.org/html/rfc768)   | User Datagram Protocol
+[RFC 793](https://tools.ietf.org/html/rfc793)   | Transmission Control Protocol
+[RFC 5246](https://tools.ietf.org/html/rfc5246) | The Transport Layer Security (TLS) Protocol Version 1.2
+[RFC 6265](https://tools.ietf.org/html/rfc6265) | HTTP State Management Mechanism (HTTP Cookie)
 
 #### Cryptography
 
 Reference | Title
 ----------|------
-[RFC 2898](http://tools.ietf.org/html/rfc2898) | PKCS #5: Password-Based Cryptography Specification Version 2.0 (PBKDF2)
+[RFC 2104](https://tools.ietf.org/html/rfc2104) | HMAC: Keyed-Hashing for Message Authentication
+[RFC 2315](https://tools.ietf.org/html/rfc2315) | PKCS #7: Cryptographic Message Syntax Version 1.5
+[RFC 2898](https://tools.ietf.org/html/rfc2898) | PKCS #5: Password-Based Cryptography Specification Version 2.0 (PBKDF2)
+[RFC 5869](http://tools.ietf.org/html/rfc5869)  | HMAC-based Extract-and-Expand Key Derivation Function (HKDF)
+[RFC 6234](https://tools.ietf.org/html/rfc6234) | US Secure Hash Algorithms (SHA and SHA-based HMAC and HKDF)
 
 #### Domain Name System (DNS)
 

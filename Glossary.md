@@ -20,6 +20,7 @@ Acronym  | Definition                                         | URI
 ---------|----------------------------------------------------|---------------------------------
 ANSI     | The American National Standards Institute          | https://www.ansi.org/
 ASF      | The Apache Software Foundation                     | https://www.apache.org/
+CRYPTREC | Cryptography Research and Evaluation Committees    | http://www.cryptrec.go.jp/english/
 DARPA    | Defense Advanced Research Projects Agency          | http://www.darpa.mil/
 fd.o     | freedesktop.org community                          | http://www.freedesktop.org/wiki/
 FSF      | The Free Software Foundation                       | https://www.fsf.org/
@@ -34,7 +35,9 @@ ISO      | The International Organization for Standardization | https://www.iso.
 ITU      | International Telecommunication Union              | https://www.itu.int
 ITU-T    | ITU Telecommunication Standardization Sector       | https://www.itu.int/ITU-T/
 MIT      | Massachusetts Institute of Technology              | http://web.mit.edu/
+NESSIE   | New European Schemes for Signatures, Integrity and Encryption | https://www.cosic.esat.kuleuven.be/nessie/
 NIST     | National Institute of Standards and Technology     | https://www.nist.gov/
+NSA      | National Security Agency                           | https://www.nsa.gov/
 OG       | The Open Group                                     | https://www.opengroup.org/
 OWASP    | The Open Web Application Security Project          | https://www.owasp.org/
 RIPE NCC | Réseaux IP Européens Network Coordination Centre   | https://www.ripe.net/
@@ -50,8 +53,11 @@ Acronym  | Definition
 7z       | An archive file format with LZMA compression
 ABNF     | Augmented Backus–Naur Form
 ACPI     | Advanced Configuration and Power Interface
+AES      | Advanced Encryption Standard
 AGPL     | GNU Affero General Public License
 API      | Application Programming Interface
+ARC4     | Alleged RC4
+ARCFOUR  | ARC4
 ARP      | Address Resolution Protocol
 ASCII    | American Standard Code for Information Interchange
 ASL      | Apache Software License
@@ -98,6 +104,8 @@ GRUB     | GNU Grand Unified Bootloader
 GZIP     | GNU data compression program and file format
 HAVEGE   | Hardware Volatile Entropy Gathering and Expansion
 HDD      | Hard Disk Drive
+HKDF     | HMAC-based extract-and-expand Key Derivation Function
+HMAC     | Hashed Message Authentication Code
 HTML     | HyperText Markup Language
 HTTP     | Hypertext Transfer Protocol
 ICMP     | Internet Control Message Protocol
@@ -162,6 +170,8 @@ POM      | Project Object Model (Apache Maven)
 POP      | Post Office Protocol
 POP3     | Post Office Protocol version 3
 POSIX    | Portable Operating System Interface
+RC4      | Rivest Cipher 4
+RC5      | Rivest Cipher 5
 RCO      | Recovery Consistency Objective
 RDBMS    | Relational Database Management System
 REST     | Representational State Transfer
