@@ -44,7 +44,9 @@ Administrative access is defined per service or per application.
 Service administrators ensure that all the required access credentials
 are up to date and securely in place.
 
-* Keys that are shared between service administrators and
+* The configuration database encryption password is kept in a text file
+  in the superuser home directory on the ACS.
+* Other keys that are shared between service administrators and
   configuration management nodes are kept in the sensitive data file system.
 * The naming convention for credential files is designed for
   key management automation and must be followed exactly.
@@ -52,12 +54,23 @@ are up to date and securely in place.
 How to obtain access credentials for each purpose is listed here
 in the order they are needed in case of disaster recovery:
 
+1. Configuration database encryption password
 1. ACS access credentials
 1. Secure offline host access credentials
 1. Application data [archive keys](Archive keys)
 1. X.509 cryptographic certificates (coming) and related passphrases
 1. SSH PKI keys
-1. Various super user passwords (coming)
+1. Various superuser passwords (coming)
+
+### Configuration database encryption password ###
+
+The Ansible Vault password is kept on the
+[ACS](https://github.com/sakaal/admin_client_ansible)
+as a single line of text in file:
+
+    /root/.vault_pass.txt
+
+This password is shared between service administrators.
 
 ### Secure offline host ###
 
@@ -70,10 +83,9 @@ Each secure offline host is for the personal use of one person only.
 Most keys are managed on a small LUKS / AES-256 encrypted file system image
 (`sensitive_data.img`) protected with strong random passphrases.
 The encrypted volume is backed up in geographically diverse locations
-and offline on removable media. It can be quickly deployed on an
-[ACS](https://github.com/sakaal/admin_client_ansible), where it is temporarily
-opened and loop mounted, to serve as the sensitive data source
-during secret credentials deployment.﻿
+and offline on removable media. It can be quickly deployed on an ACS,
+where it is temporarily opened and loop mounted, to serve as the sensitive
+data source during secret credentials deployment.﻿
 
 Service administrators may use either personal (recommended)
 or shared copies of the sensitive data volume.
@@ -126,6 +138,8 @@ are protecting; for example, if a private key is on the secure offline host,
 then the passphrase may be kept on paper in a separate
 [document safe](Document safe).
 
+* The configuration database encryption password (unlimited access to
+  protected configuration data)
 * Bastion configuration signing GPG private keys and their passphrases
   (unlimited access to a service instance)
 * The sensitive data file system encryption passphrase (unlimited access
