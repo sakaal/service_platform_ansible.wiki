@@ -45,7 +45,7 @@ Service administrators ensure that all the required access credentials
 are up to date and securely in place.
 
 * The configuration database encryption password is kept in a text file
-  in the superuser home directory on the ACS.
+  in the ACS user home directory.
 * Other keys that are shared between service administrators and
   configuration management nodes are kept in the sensitive data file system.
 * The naming convention for credential files is designed for
@@ -68,7 +68,7 @@ The Ansible Vault password is kept on the
 [ACS](https://github.com/sakaal/admin_client_ansible)
 as a single line of text in file:
 
-    /root/.vault_pass.txt
+    ~/.vault_pass.txt
 
 This password is shared between service administrators.
 
