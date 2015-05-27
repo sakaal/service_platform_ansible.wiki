@@ -21,7 +21,7 @@ irreplaceable data or leak private information to the world.
 When any such risk may actualize, it is essential that the
 security routines were properly followed all the way through
 until that unfortunate day. Having a practice routine allows for
-the training to kick in when it's needed, and more importantly,
+the training to kick in when it is needed, and more importantly,
 can prevent many incidents from happening in the first place,
 rather than only reacting after an event has occurred.
 
@@ -43,7 +43,7 @@ before the investment decision.
 
 * Anchor the safe by bolting it to the concrete floor.
 
-Most people don't really need to worry about anyone actually trying to
+Most people do not really need to worry about anyone actually trying to
 steal the backup copies of their data and access secrets. Usually, the
 main reason for having a safe is protection from other threats.
 Nevertheless, the burglars may take the whole safe, even if they were
@@ -98,6 +98,7 @@ Recommended paper and ink for keeping long-term records:
   conforming to ISO&nbsp;9706 (or ISO&nbsp;11108)
 * Waterproof (and washing-machine-proof) archival-quality document ink;
   for example, a roller ball pen conforming to DIN&nbsp;ISO&nbsp;14145-2
+  or an acid free marker
 
 Stacked notes made on paper with a smooth surface are easier to browse.
 
@@ -109,7 +110,7 @@ are completely combusted into fine ashes not recognizable as paper.
 #### Disposal of digital media
 
 Try to dispose of old storage devices while they are still functional.
-This allows shredding the entire contents of the device before it's passed
+This allows shredding the entire contents of the device before it is passed
 on to a disposal service.
 
 If you have followed the instructions and used only encrypted file systems,
@@ -150,7 +151,7 @@ and start your own style. Let the tradition evolve.
 
 ### Tokens of dedication
 
-To be intellectually honest, you don't really need a special pen just for
+To be intellectually honest, you do not really need a special pen just for
 writing down passwords, but having a such thing can remind you of good
 security practices—and, at the end of the day, it *is* a really cool pen.
 
@@ -161,5 +162,5 @@ so let them happen when you know that it is right.
 
 Aligning your emotional orientation with what you aspire to achieve is
 the secret to entering the flow state of mind. It makes all the difference.
-How exactly you do this may vary. It doesn't have to be password notes.
+How exactly you do this may vary. It does not have to be password notes.
 It can be anything that you care about.
