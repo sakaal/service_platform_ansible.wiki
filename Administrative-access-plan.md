@@ -54,6 +54,7 @@ are up to date and securely in place.
 How to obtain access credentials for each purpose is listed here
 in the order they are needed in case of disaster recovery:
 
+1. Password manager database access credentials
 1. Configuration database encryption password
 1. ACS access credentials
 1. Secure offline host access credentials
@@ -61,6 +62,16 @@ in the order they are needed in case of disaster recovery:
 1. X.509 cryptographic certificates (coming) and related passphrases
 1. SSH PKI keys
 1. Various superuser passwords (coming)
+
+### Password manager database access credentials ###
+
+The current password manager database is kept on the
+[ACS](https://github.com/sakaal/admin_client_ansible).
+
+The key file should be kept on removable media that is only connected to the ACS when used.
+
+Backups of the password manager database, its master password, and key file
+are kept in the document safe.
 
 ### Configuration database encryption password ###
 
@@ -138,6 +149,8 @@ are protecting; for example, if a private key is on the secure offline host,
 then the passphrase may be kept on paper in a separate
 [document safe](Document safe).
 
+* The password manager database, master password, and key file
+  (unlimited access to a service instance)
 * The configuration database encryption password (unlimited access to
   protected configuration data)
 * Bastion configuration signing GPG private keys and their passphrases
