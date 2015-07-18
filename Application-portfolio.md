@@ -42,18 +42,18 @@ Character encoding                  | ISO/IEC 8859 | International Standard Orga
 Encoding, representation and handling of text | Unicode | The Unicode Consortium            | ASCII
 Universal Character Set (UCS)       | ISO/IEC 10646 | International Standard Organization   | Unicode
 UCS Transformation Format 8-bit (UTF-8) | RFC&nbsp;3629 | IS                   | UCS, Unicode
-Syntax specification | Augmented Backus-Naur Form (BNF), [RFC&nbsp;5234](http://tools.ietf.org/html/rfc5234) | IS | US-ASCII, Unicode
+Syntax specification                | Augmented Backus-Naur Form (BNF), [RFC&nbsp;5234](http://tools.ietf.org/html/rfc5234) | IS | US-ASCII, Unicode
 [Regular expression](http://en.wikipedia.org/wiki/Regular_expression) (regex) | Several (grep, sed, Gnulib, Perl, Python, Tcl, PostgreSQL, Java, JavaScript, ...) | [Regex&nbsp;info](http://www.regular-expressions.info/tools.html) | BNF, Unicode
-Human-readable data interchange | JavaScript Object Notation (JSON), RFC&nbsp;4627 | IS | UTF-8
+Human-readable data interchange     | JavaScript Object Notation (JSON), RFC&nbsp;4627 | IS | UTF-8
 Human friendly data serialization standard | YAML | Oren Ben-Kiki, Clark Evans, Ingy döt Net | UTF-8
-Uniform resource identifier | URI, [RFC&nbsp;3986](http://tools.ietf.org/html/rfc3986) | IS | DNS, IP, TCP, UDP, SCTP, UTF-8
-Cascading Style Sheets (CSS) | [CSS](http://www.w3.org/Style/CSS/) [Level&nbsp;2](http://www.w3.org/TR/CSS2/) | W3C | HTML, XML, UCS, Unicode, URI, MIME, HTTP, DOM, SGML, sRGB, PNG, SVG, [more...](http://www.w3.org/TR/CSS2/refs.html#normative)
+Uniform resource identifier         | URI, [RFC&nbsp;3986](http://tools.ietf.org/html/rfc3986) | IS | DNS, IP, TCP, UDP, SCTP, UTF-8
+Cascading Style Sheets (CSS)        | [CSS](http://www.w3.org/Style/CSS/) [Level&nbsp;2](http://www.w3.org/TR/CSS2/) | W3C | HTML, XML, UCS, Unicode, URI, MIME, HTTP, DOM, SGML, sRGB, PNG, SVG, [more...](http://www.w3.org/TR/CSS2/refs.html#normative)
 Extensible Markup Language (XML)    | XML           | W3C       | (SGML)
 HyperText Markup Language (HTML)    | [HTML5](http://www.w3.org/TR/html5/), [HTML 4.01](http://www.w3.org/TR/html401/), ISO/IEC 15445 | W3C | URI, CSS
 Distributed hypermedia application protocol | Hypertext Transfer Protocol (HTTP), RFCs&nbsp;[7230](http://tools.ietf.org/html/rfc7230), [7231](http://tools.ietf.org/html/rfc7231), [7232](http://tools.ietf.org/html/rfc7232), [7233](http://tools.ietf.org/html/rfc7233), [7234](http://tools.ietf.org/html/rfc7234), and [7235](http://tools.ietf.org/html/rfc7235) | W3C | TCP, HTML, URI
-Database query language           | SQL, ISO/IEC 9075 | International Standard Organization | SQL
-Web API architecture | Representational state transfer (REST) | W3C | HTTP
-Advanced Encryption Standard (AES) | FIPS PUB 197, ISO/IEC 18033-3 | NIST (CRYPTREC, NESSIE, NSA) | Rijndael
+Database query language             | SQL, ISO/IEC 9075 | International Standard Organization | SQL
+Web API architecture                | Representational state transfer (REST) | W3C | HTTP
+Advanced Encryption Standard (AES)  | [FIPS PUB 197](http://csrc.nist.gov/publications/fips/fips197/fips-197.pdf), ISO/IEC 18033-3 | NIST (CRYPTREC, NESSIE, NSA) | Rijndael
 
 ### ISO References
 
@@ -129,6 +129,8 @@ Reference | Title
 [RFC 792](https://tools.ietf.org/html/rfc792)   | Internet Control Message Protocol
 [RFC 768](https://tools.ietf.org/html/rfc768)   | User Datagram Protocol
 [RFC 793](https://tools.ietf.org/html/rfc793)   | Transmission Control Protocol
+[RFC 2246](https://tools.ietf.org/html/rfc2246) | The TLS Protocol Version 1.0
+[RFC 4346](https://tools.ietf.org/html/rfc4346) | The Transport Layer Security (TLS) Protocol Version 1.1
 [RFC 5246](https://tools.ietf.org/html/rfc5246) | The Transport Layer Security (TLS) Protocol Version 1.2
 [RFC 6265](https://tools.ietf.org/html/rfc6265) | HTTP State Management Mechanism (HTTP Cookie)
 
@@ -139,8 +141,17 @@ Reference | Title
 [RFC 2104](https://tools.ietf.org/html/rfc2104) | HMAC: Keyed-Hashing for Message Authentication
 [RFC 2315](https://tools.ietf.org/html/rfc2315) | PKCS #7: Cryptographic Message Syntax Version 1.5
 [RFC 2898](https://tools.ietf.org/html/rfc2898) | PKCS #5: Password-Based Cryptography Specification Version 2.0 (PBKDF2)
+[RFC 4880](https://tools.ietf.org/html/rfc4880) | OpenPGP Message Format
 [RFC 5869](http://tools.ietf.org/html/rfc5869)  | HMAC-based Extract-and-Expand Key Derivation Function (HKDF)
 [RFC 6234](https://tools.ietf.org/html/rfc6234) | US Secure Hash Algorithms (SHA and SHA-based HMAC and HKDF)
+
+#### OAuth 2.0
+
+Reference | Title
+----------|------
+[RFC 6749](https://tools.ietf.org/html/rfc6749) | The OAuth 2.0 Authorization Framework
+[RFC 6750](https://tools.ietf.org/html/rfc6750) | The OAuth 2.0 Authorization Framework: Bearer Token Usage
+[RFC 6819](https://tools.ietf.org/html/rfc6819) | OAuth 2.0 Threat Model and Security Considerations
 
 #### Domain Name System (DNS)
 
@@ -238,12 +249,6 @@ Automated updates                    | yum-cron       |                         
 Operating System (OS)                | CentOS         | The CentOS Project (Red Hat)           | Linux, yum
 Hardware virtualization (hypervisor) | Linux Kernel-based Virtual Machine (KVM), libvirt | Red Hat | Linux
 Virtualization management            | libvirt        | Red Hat                                | Linux
-
-#### IETF References
-
-Reference | Title
-----------|-------
-[RFC&nbsp;4880](http://tools.ietf.org/html/rfc4880) | OpenPGP Message Format
 
 ### Platform components
 
